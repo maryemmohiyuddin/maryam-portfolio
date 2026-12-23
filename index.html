@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maryam Mohiyuddin · AI Agent & Automation Developer</title>
+<meta name="description" content="Maryam Mohiyuddin builds AI agents, voice agents, automations and full-stack AI apps. Top Rated Plus on Upwork, 100% Job Success.">
+<meta property="og:title" content="Maryam Mohiyuddin · AI Agent & Automation Developer">
+<meta property="og:description" content="AI agents, voice agents, automations and full-stack AI apps. Top Rated Plus · 100% Job Success.">
+<meta property="og:image" content="/04-0.jpg">
+<link rel="icon" href="/maryam.jpg">
+<style>
+@font-face{font-family:Inter;src:url(/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Outfit;src:url(/outfit-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Outfit;src:url(/outfit-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--bg:#0B0C10;--bg2:#12141A;--card:#161921;--line:#232733;--ink:#F2F3F5;--mid:#A3A8B3;--soft:#6F7480;--acc:#8B7CF6;--acc2:#B4A9FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:600;margin-bottom:14px}
+.sec-title{font-size:clamp(30px,4vw,42px);margin-bottom:12px}
+.sec-title span{color:var(--acc)}
+.sec-sub{color:var(--mid);max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s}
+.btn.primary{background:var(--acc);color:#0B0C10}
+.btn.primary:hover{background:var(--acc2)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--acc)}
+
+/* hero */
+.hero{padding:110px 0 70px;text-align:center}
+.avatar{width:176px;height:176px;border-radius:50%;margin:0 auto 28px;padding:5px;background:conic-gradient(from 200deg,var(--acc),#3a3460,var(--acc));}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--bg);display:block}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero h1 span{color:var(--acc)}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--ink);margin-top:10px;font-weight:500}
+.lead{color:var(--mid);max-width:620px;margin:16px auto 30px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.badges{display:flex;justify-content:center;gap:0;margin:56px auto 0;max-width:760px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}
+.badges div{flex:1;padding:18px 10px;border-left:1px solid var(--line)}
+.badges div:first-child{border-left:0}
+.badges b{display:block;font-family:Outfit;font-size:22px}
+.badges span{font-size:13px;color:var(--soft)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;margin-top:40px}
+.about-text p{color:var(--mid);margin-bottom:14px}
+.about-text p strong{color:var(--ink);font-weight:600}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.skills span{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);color:var(--ink)}
+.tl{border-left:1px solid var(--line);padding-left:24px}
+.tl .item{position:relative;margin-bottom:24px}
+.tl .item::before{content:"";position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.tl .when{font-size:13px;color:var(--acc2)}
+.tl h3{font-size:18px;margin:2px 0}
+.tl .at{font-size:14px;color:var(--soft)}
+.tl p{font-size:14px;color:var(--mid);margin-top:4px}
+
+/* projects */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:32px 0 28px}
+.filters button{font:inherit;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mid);cursor:pointer}
+.filters button.on{background:var(--acc);border-color:var(--acc);color:#0B0C10;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.25s;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit}
+.card:hover{transform:translateY(-4px);border-color:#3a3f52}
+.card .thumb{aspect-ratio:16/10;background:#000;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:.4s}
+.card:hover .thumb img{transform:scale(1.04)}
+.card .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.card .cat{font-size:12px;color:var(--acc2);font-weight:600;letter-spacing:.04em}
+.card h3{font-size:19px;margin:6px 0 6px}
+.card p{font-size:14px;color:var(--mid);flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:12px;padding:3px 9px;border-radius:6px;background:#1E2230;color:#C9CDD6}
+.card .more{font-size:13px;color:var(--acc2);margin-top:12px}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.stars{color:#F5B83D;letter-spacing:2px;font-size:15px}
+.review q{display:block;font-size:17px;margin:12px 0 14px;quotes:"“" "”"}
+.review small{color:var(--soft);font-size:13px}
+
+/* contact */
+.contact{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact h2{font-size:clamp(30px,4vw,42px)}
+.contact p{color:var(--mid);margin-top:10px}
+.links{display:flex;flex-direction:column;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);transition:.2s}
+.links a:hover{border-color:var(--acc)}
+.links small{color:var(--soft);display:block;font-size:12px}
+footer{padding:40px 0;color:var(--soft);font-size:13px;text-align:center}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(5,6,9,.86);display:none;z-index:50;overflow:auto;padding:40px 20px}
+.modal.open{display:block}
+.mbox{max-width:980px;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.mhead{padding:28px 32px 10px;display:flex;justify-content:space-between;gap:20px}
+.mhead h3{font-size:30px}
+.mhead .role2{color:var(--soft);font-size:14px;margin-top:6px}
+.x{background:none;border:1px solid var(--line);color:var(--ink);width:40px;height:40px;border-radius:10px;font-size:20px;cursor:pointer;flex:none}
+.mimgs{padding:16px 32px;display:grid;gap:14px}
+.mimgs img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.mtext{padding:8px 32px 32px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
+.mtext p{color:var(--mid)}
+.mtext h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);margin:18px 0 8px}
+.mtext ul{list-style:none}
+.mtext li{color:var(--mid);font-size:15px;padding-left:16px;position:relative;margin-bottom:6px}
+.mtext li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:2px;background:var(--acc)}
+.result{background:#1A1730;border:1px solid #2D2756;border-radius:10px;padding:14px 16px;color:#D9D4FF;font-size:15px;margin-top:18px}
+.verify{display:inline-block;margin-top:16px;font-size:14px;color:var(--acc2)}
+
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact,.mtext{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}}
+@media(max-width:600px){section{padding:72px 0}.grid{grid-template-columns:1fr}.badges{flex-wrap:wrap}.badges div{flex:1 1 50%;border-left:0;border-top:1px solid var(--line)}.contact{padding:32px 22px}.mhead,.mimgs{padding-left:18px;padding-right:18px}.mtext{padding:8px 18px 24px}}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="avatar"><img src="/maryam.jpg" alt="Maryam Mohiyuddin"></div>
+  <h1>Maryam <span>Mohiyuddin</span></h1>
+  <div class="role">AI Agent &amp; Automation Developer</div>
+  <p class="lead">I build AI agents, voice agents and full-stack AI apps that connect to your data, tools and CRM, and actually do the work. Claude, n8n, Python, Next.js.</p>
+  <div class="ctas">
+    <a class="btn primary" href="#work">View my work →</a>
+    <a class="btn ghost" href="mailto:maryem.mohiyuddin@gmail.com">Email me</a>
+  </div>
+  <div class="badges">
+    <div><b>Top Rated Plus</b><span>Upwork · top 3%</span></div>
+    <div><b>100%</b><span>Job Success</span></div>
+    <div><b>$50K+</b><span>earned on Upwork</span></div>
+    <div><b>2,226</b><span>hours delivered</span></div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">About</div>
+    <h2 class="sec-title">Most AI projects don't fail because of the <span>model</span>.</h2>
+    <p class="sec-sub">They fail because the AI can't reliably reach your data, your tools and your business rules. That gap is where I work.</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a <strong>full-stack engineer who builds AI</strong>, so I deliver the AI part and also the app, the database and the connections around it.</p>
+        <p>I build <strong>AI automations</strong> in n8n, Make, Zapier and Python, <strong>AI agents</strong> with Claude and the OpenAI API, <strong>chatbots and voice agents</strong> with VAPI, ElevenLabs and Deepgram, and <strong>full-stack AI apps</strong> with Next.js, React, Django and FastAPI.</p>
+        <p>I also take over AI tools that are stuck: debugging agent logic, tuning prompts, fixing integrations and adding features.</p>
+        <div class="skills">
+          <span>Claude</span><span>OpenAI API</span><span>n8n</span><span>Make</span><span>Zapier</span><span>RAG</span><span>VAPI</span><span>ElevenLabs</span><span>Deepgram</span><span>Python</span><span>FastAPI</span><span>Django</span><span>Next.js</span><span>React</span><span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Supabase</span><span>Docker</span><span>AWS</span>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="item"><div class="when">Nov 2024 – now</div><h3>AI Agent Developer</h3><div class="at">Upwork · Freelance</div><p>AI agents, voice agents, automations and full-stack AI apps for clients. 500+ hours on a large Claude AI application.</p></div>
+        <div class="item"><div class="when">Mar 2024 – May 2026</div><h3>Associate Software Engineer</h3><div class="at">Splendid Mark</div><p>REST APIs, AI features in Python, React frontends with Node.js and Django backends.</p></div>
+        <div class="item"><div class="when">Feb – Aug 2024</div><h3>Software Engineer</h3><div class="at">Techanzy</div><p>Production MERN apps, Python automation scripts and voice AI features.</p></div>
+        <div class="item"><div class="when">2023</div><h3>Trainee &amp; Junior Instructor</h3><div class="at">Knowledge Streams · KICS, UET Lahore</div><p>MERN project management system; taught full-stack web development.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2 class="sec-title">My <span>projects</span></h2>
+    <p class="sec-sub">Real client projects, each one listed on my verified Upwork profile. Click a project to see the screens.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="eyebrow">Client feedback</div>
+    <h2 class="sec-title">What clients <span>say</span></h2>
+    <p class="sec-sub">From completed jobs on Upwork.</p>
+    <div class="reviews" id="reviews-list"></div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <div class="eyebrow">Get in touch</div>
+        <h2>Tell me what you want your AI to do.</h2>
+        <p>I'll tell you the best way to build it. I usually reply within a few hours.</p>
+      </div>
+      <div class="links">
+        <a href="mailto:maryem.mohiyuddin@gmail.com"><span><small>Email</small>maryem.mohiyuddin@gmail.com</span><span>→</span></a>
+        <a href="https://www.upwork.com/freelancers/~01e7e5111c42a93c25" target="_blank" rel="noopener"><span><small>Upwork</small>Top Rated Plus profile</span><span>↗</span></a>
+        <a href="https://www.linkedin.com/in/maryemmohiyuddin/" target="_blank" rel="noopener"><span><small>LinkedIn</small>linkedin.com/in/maryemmohiyuddin</span><span>↗</span></a>
+        <a href="/Maryam-Mohiyuddin-Portfolio.pdf" download><span><small>PDF</small>Download portfolio</span><span>↓</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Maryam Mohiyuddin · Lahore, Pakistan · Working remotely worldwide</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="mbox">
+    <div class="mhead"><div><div class="eyebrow" id="m-cat" style="margin:0 0 6px"></div><h3 id="m-title"></h3><div class="role2" id="m-role"></div></div><button class="x" id="m-close" aria-label="Close">×</button></div>
+    <div class="mimgs" id="m-imgs"></div>
+    <div class="mtext">
+      <div><p id="m-sum"></p><div class="result" id="m-out"></div><a class="verify" href="https://www.upwork.com/freelancers/~01e7e5111c42a93c25" target="_blank" rel="noopener">Verify on my Upwork portfolio ↗</a></div>
+      <div><h4 style="margin-top:0">What I built</h4><ul id="m-did"></ul><h4>Stack</h4><div class="tags" id="m-stack"></div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DATA = {
+ "projects": [
+  {
+   "n": "01",
+   "title": "AI Social Media Automation",
+   "short": "Writes, designs, schedules, publishes and replies across social channels, then learns from the results. Built in n8n.",
+   "summary": "An AI platform that runs most of the daily social media workflow from one place, so a team no longer juggles separate tools for writing, scheduling, posting and replies.",
+   "role": "AI Agent Developer: AI platform, Python and API integration",
+   "did": [
+    "Content and caption generation, image creation and post rewriting",
+    "Scheduling, best-time selection and publishing across several platforms",
+    "AI replies to comments and direct messages",
+    "Engagement analysis fed back into the next round of content"
+   ],
+   "stack": [
+    "AI agents",
+    "LLM APIs",
+    "Python",
+    "Platform APIs",
+    "Scheduling"
+   ],
+   "outcome": "One connected application for the full content cycle (planning, creation, publishing, engagement and review) instead of separate tools for writing, scheduling, posting and replies.",
+   "cats": [
+    "Automation",
+    "AI agents"
+   ],
+   "imgs": [
+    "01-0.jpg"
+   ]
+  },
+  {
+   "n": "02",
+   "title": "AI Content Automation",
+   "short": "Airtable → OpenAI → video → YouTube. A manual content process, fully automated in Python.",
+   "summary": "A Python pipeline that replaced a manual content process end to end: from source data to a finished video on YouTube, with no copy-and-paste between tools.",
+   "role": "Python AI Developer: AI model integration and automation",
+   "did": [
+    "Pulled source records from Airtable and generated content with OpenAI",
+    "Wrote the results back to Airtable as the single source of truth",
+    "Fed the content into an automated video build",
+    "Published the finished videos to YouTube"
+   ],
+   "stack": [
+    "Python",
+    "OpenAI API",
+    "Airtable API",
+    "YouTube API",
+    "Video processing"
+   ],
+   "outcome": "Repeated copy-and-paste work between tools is gone: data moves from source to published video as one process.",
+   "cats": [
+    "Automation"
+   ],
+   "imgs": [
+    "02-0.jpg",
+    "02-1.jpg"
+   ]
+  },
+  {
+   "n": "03",
+   "title": "Financial AI Platform",
+   "short": "A Claude-powered risk and research workspace for CIOs, CFOs and portfolio teams.",
+   "summary": "A research platform for CIOs, CFOs, analysts and portfolio managers, where Claude works with structured financial data instead of acting as a simple chatbot.",
+   "role": "AI Platform Developer: Claude, AI development and API integration",
+   "did": [
+    "Portfolio management and stock market analysis in one workspace",
+    "Company financials, knowledge graphs and scenario modelling",
+    "AI-powered research and risk review on top of the data",
+    "Architecture connecting financial data, APIs and model workflows"
+   ],
+   "stack": [
+    "Claude",
+    "AI agents",
+    "Knowledge graphs",
+    "APIs",
+    "Web app"
+   ],
+   "outcome": "Finance teams study investments, explore links between companies, compare financials, review risk and generate research from one platform.",
+   "cats": [
+    "AI agents",
+    "Full-stack"
+   ],
+   "imgs": [
+    "03-0.jpg"
+   ]
+  },
+  {
+   "n": "04",
+   "title": "AI Trading Platform",
+   "short": "A conversational trading assistant for crypto, Forex and Polymarket, with live market data behind every answer.",
+   "summary": "A conversational trading assistant for Forex and Polymarket that answers questions using the user's investment profile, market trends, history and quantitative models.",
+   "role": "AI App Developer: Claude, NLP, Python and AI model integration",
+   "did": [
+    "Chat assistant connected to live and historical market data",
+    "Personalised insights based on each user's investment profile",
+    "Quantitative models running behind the conversation",
+    "Application logic linking user questions to financial data"
+   ],
+   "stack": [
+    "Claude",
+    "NLP",
+    "Python",
+    "Market data APIs",
+    "Forex · Polymarket"
+   ],
+   "outcome": "Complex market information becomes a simple conversation: users ask questions and review the analysis in one place.",
+   "cats": [
+    "AI agents",
+    "Full-stack"
+   ],
+   "imgs": [
+    "04-0.jpg",
+    "04-1.jpg",
+    "04-2.jpg",
+    "04-3.jpg"
+   ]
+  },
+  {
+   "n": "05",
+   "title": "AI Document Platform",
+   "short": "Content-X-Ray: analyses a website or document with OpenAI, maps its themes in InfraNodus and outputs a PDF report.",
+   "summary": "Content-X-Ray: a Next.js app that analyses a website or uploaded document and turns the result into a structured PDF report.",
+   "role": "AI Web Developer: React, JavaScript and AI model integration",
+   "did": [
+    "URL and file input with document processing",
+    "OpenAI analysis of the content",
+    "Theme and relationship graph with InfraNodus",
+    "Finished PDF report generated with CraftMyPDF"
+   ],
+   "stack": [
+    "Next.js",
+    "React",
+    "OpenAI API",
+    "InfraNodus",
+    "CraftMyPDF"
+   ],
+   "outcome": "Users go from input to analysis, visualisation and a finished report in one app instead of moving between tools.",
+   "cats": [
+    "Full-stack"
+   ],
+   "imgs": [
+    "05-0.jpg"
+   ]
+  },
+  {
+   "n": "06",
+   "title": "Voice AI Chatbot",
+   "short": "Speak a question, hear the answer. Deepgram for speech-to-text, a retrieval chatbot, ElevenLabs for the voice.",
+   "summary": "A chatbot people talk to instead of type to: spoken questions in, natural spoken answers out, in real time.",
+   "role": "AI Developer: NLP, voice AI, APIs and web development",
+   "did": [
+    "Speech-to-text with Deepgram",
+    "Chatbot response generation",
+    "Natural voice output with ElevenLabs",
+    "Real-time flow tuned to feel clear and responsive"
+   ],
+   "stack": [
+    "Deepgram",
+    "ElevenLabs",
+    "NLP",
+    "APIs",
+    "Web app"
+   ],
+   "outcome": "A simple two-way voice experience, with several services working together in real time.",
+   "cats": [
+    "Voice AI"
+   ],
+   "imgs": [
+    "06-0.jpg",
+    "06-1.jpg"
+   ]
+  },
+  {
+   "n": "07",
+   "title": "AI Sales Calling App",
+   "short": "AI sales voice agents on VAPI, with call scheduling, a knowledge base and WhatsApp follow-ups.",
+   "summary": "A Django application for setting up, scheduling and supporting sales interview calls, with AI voice agents for client conversations.",
+   "role": "AI App Developer: Python, AI development and API integration",
+   "did": [
+    "VAPI to create and manage calls and schedules",
+    "Knowledge base for interviewers during calls",
+    "ElevenLabs voice agents for client conversations",
+    "Backend and scheduling logic in Python and Django"
+   ],
+   "stack": [
+    "Python",
+    "Django",
+    "VAPI",
+    "ElevenLabs",
+    "Scheduling"
+   ],
+   "outcome": "Teams organise calls, use voice agents and manage the information around each conversation from one application.",
+   "cats": [
+    "Voice AI",
+    "Full-stack"
+   ],
+   "imgs": [
+    "07-0.jpg",
+    "07-1.jpg"
+   ]
+  },
+  {
+   "n": "08",
+   "title": "AI Sales Dashboard",
+   "short": "One dashboard to create campaigns and monitor every AI sales call and its outcome.",
+   "summary": "Sales ImplementAI: one interface for teams running inbound and outbound call campaigns across organisations, built for high call volumes.",
+   "role": "Web App Developer: Python, AI implementation and APIs",
+   "did": [
+    "Organisation and campaign setup",
+    "Call monitoring and activity review",
+    "Reporting dashboards",
+    "Backend structured for large call volumes"
+   ],
+   "stack": [
+    "Python",
+    "Django",
+    "Dashboards",
+    "Call management"
+   ],
+   "outcome": "Call information is easy to see and manage instead of being spread across different tools.",
+   "cats": [
+    "Full-stack"
+   ],
+   "imgs": [
+    "08-0.jpg",
+    "08-1.jpg"
+   ]
+  },
+  {
+   "n": "09",
+   "title": "Python Video Automation",
+   "short": "Puts a user's face onto a moving cartoon character in every frame, with Python and OpenCV.",
+   "summary": "InspirationAnimation: a tool that places a user's cartoon face onto a moving character in every frame of a video, work that would otherwise be done by hand.",
+   "role": "Python Developer: automation, video processing and AI tools",
+   "did": [
+    "Detection of a green target area on the character's face",
+    "Frame-by-frame tracking as the character moves",
+    "Position matching so the new face stays aligned",
+    "Fully automated output video"
+   ],
+   "stack": [
+    "Python",
+    "OpenCV",
+    "Video processing"
+   ],
+   "outcome": "Editing that would otherwise be done frame by frame is handled entirely by code.",
+   "cats": [
+    "Automation"
+   ],
+   "imgs": [
+    "09-0.jpg",
+    "09-1.jpg"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "q": "Maryam is one of the most talented freelancers on this platform. She took initiative, asked questions and shattered EVERY expectation I had.",
+   "job": "Improve Python (Pyside6) UI",
+   "date": "Jun 2025"
+  },
+  {
+   "q": "I was very impressed with the quality, communication, and efficiency of Maryam and team's work. They understood the requirements well and actually provided suggestions on how to make the project better.",
+   "job": "Full-Stack Developer for Interactive Web Calculator",
+   "date": "Feb 2026"
+  },
+  {
+   "q": "Maryam did a great job on redesign our site, which was in bad shape after a previous developer. I highly recommend Maryam and her work.",
+   "job": "Website Redesign and Scalable Survey Platform PoC",
+   "date": "Feb 2025"
+  },
+  {
+   "q": "Absolutely fantastic. Talented developer. Kind, understanding and just a pleasure to work with. Would recommend.",
+   "job": "Pyside6 UI/UX Dashboard Page rework",
+   "date": "Jul 2025"
+  }
+ ]
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cats = ['All','AI agents','Automation','Voice AI','Full-stack'];
+const grid = document.getElementById('grid'), filters = document.getElementById('filters');
+function render(cat){
+  grid.innerHTML = DATA.projects.filter(p => cat==='All' || p.cats.includes(cat)).map(p => `
+    <button class="card" data-n="${p.n}">
+      <div class="thumb"><img loading="lazy" src="/${p.imgs[0]}" alt="${esc(p.title)}"></div>
+      <div class="body"><div class="cat">${p.cats.join(' · ')}</div><h3>${esc(p.title)}</h3><p>${esc(p.short)}</p>
+      <div class="tags">${p.stack.slice(0,4).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+      <div class="more">${p.imgs.length} screen${p.imgs.length>1?'s':''} · View project →</div></div>
+    </button>`).join('');
+}
+filters.innerHTML = cats.map((c,i)=>`<button class="${i?'':'on'}" data-c="${c}">${c}</button>`).join('');
+filters.addEventListener('click', e => { const b=e.target.closest('button'); if(!b) return; filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on', x===b)); render(b.dataset.c); });
+render('All');
+const modal = document.getElementById('modal');
+grid.addEventListener('click', e => {
+  const c = e.target.closest('.card'); if(!c) return;
+  const p = DATA.projects.find(x => x.n === c.dataset.n);
+  document.getElementById('m-cat').textContent = p.cats.join(' · ');
+  document.getElementById('m-title').textContent = p.title;
+  document.getElementById('m-role').textContent = p.role;
+  document.getElementById('m-imgs').innerHTML = p.imgs.map(i=>`<img src="/${i}" alt="${esc(p.title)} screen">`).join('');
+  document.getElementById('m-sum').textContent = p.summary;
+  document.getElementById('m-out').textContent = p.outcome;
+  document.getElementById('m-did').innerHTML = p.did.map(d=>`<li>${esc(d)}</li>`).join('');
+  document.getElementById('m-stack').innerHTML = p.stack.map(t=>`<span>${esc(t)}</span>`).join('');
+  modal.classList.add('open'); modal.scrollTop = 0; document.body.style.overflow='hidden';
+});
+function closeM(){ modal.classList.remove('open'); document.body.style.overflow=''; }
+document.getElementById('m-close').onclick = closeM;
+modal.addEventListener('click', e => { if(e.target === modal) closeM(); });
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeM(); });
+document.getElementById('reviews-list').innerHTML = DATA.quotes.map(q=>`<div class="review"><div class="stars">★★★★★</div><q>${esc(q.q)}</q><small>${esc(q.job)} · ${esc(q.date)}</small></div>`).join('');
+</script>
+</body>
+</html>
