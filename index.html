@@ -67,8 +67,8 @@ section{padding:96px 0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.25s;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit}
 .card:hover{transform:translateY(-4px);border-color:#3a3f52}
-.card .thumb{aspect-ratio:16/10;background:#000;overflow:hidden}
-.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:.4s}
+.card .thumb{aspect-ratio:16/10;background:#0E1016;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;border-bottom:1px solid var(--line)}
+.card .thumb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.45);transition:.4s}
 .card:hover .thumb img{transform:scale(1.04)}
 .card .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
 .card .cat{font-size:12px;color:var(--acc2);font-weight:600;letter-spacing:.04em}
@@ -116,6 +116,29 @@ footer{padding:40px 0;color:var(--soft);font-size:13px;text-align:center}
 
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact,.mtext{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}}
 @media(max-width:600px){section{padding:72px 0}.grid{grid-template-columns:1fr}.badges{flex-wrap:wrap}.badges div{flex:1 1 50%;border-left:0;border-top:1px solid var(--line)}.contact{padding:32px 22px}.mhead,.mimgs{padding-left:18px;padding-right:18px}.mtext{padding:8px 18px 24px}}
+
+.about-top{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start;margin-bottom:48px}
+.bio{color:var(--mid);font-size:17px;margin-top:6px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.facts div{background:var(--card);padding:14px 16px;font-size:15px}
+.facts small{display:block;font-size:12px;color:var(--soft);margin-bottom:2px}
+.about-top .sec-sub{margin:0}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.25s}
+.svc-card:hover{border-color:#3a3f52;transform:translateY(-3px)}
+.svc-card .ic{width:40px;height:40px;border-radius:10px;background:#1E1B33;color:var(--acc2);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:16px}
+.svc-card h3{font-size:18px;margin-bottom:8px}
+.svc-card p{font-size:14px;color:var(--mid)}
+.mini-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.mini-tags span{font-size:12px;padding:3px 9px;border-radius:6px;background:#1E2230;color:#C9CDD6}
+.exp{border-top:1px solid var(--line);margin-top:14px}
+.exp-row{display:grid;grid-template-columns:170px 300px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.exp-row .when{font-size:14px;color:var(--acc2)}
+.exp-row h3{font-size:18px}
+.exp-row .at{font-size:14px;color:var(--soft)}
+.exp-row p{font-size:15px;color:var(--mid)}
+@media(max-width:900px){.about-top{grid-template-columns:1fr;gap:12px}.svc{grid-template-columns:repeat(2,1fr)}.exp-row{grid-template-columns:1fr;gap:4px}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -139,24 +162,39 @@ footer{padding:40px 0;color:var(--soft);font-size:13px;text-align:center}
 
 <section id="about">
   <div class="wrap">
-    <div class="eyebrow">About</div>
-    <h2 class="sec-title">Most AI projects don't fail because of the <span>model</span>.</h2>
-    <p class="sec-sub">They fail because the AI can't reliably reach your data, your tools and your business rules. That gap is where I work.</p>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>I'm a <strong>full-stack engineer who builds AI</strong>, so I deliver the AI part and also the app, the database and the connections around it.</p>
-        <p>I build <strong>AI automations</strong> in n8n, Make, Zapier and Python, <strong>AI agents</strong> with Claude and the OpenAI API, <strong>chatbots and voice agents</strong> with VAPI, ElevenLabs and Deepgram, and <strong>full-stack AI apps</strong> with Next.js, React, Django and FastAPI.</p>
-        <p>I also take over AI tools that are stuck: debugging agent logic, tuning prompts, fixing integrations and adding features.</p>
-        <div class="skills">
-          <span>Claude</span><span>OpenAI API</span><span>n8n</span><span>Make</span><span>Zapier</span><span>RAG</span><span>VAPI</span><span>ElevenLabs</span><span>Deepgram</span><span>Python</span><span>FastAPI</span><span>Django</span><span>Next.js</span><span>React</span><span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Supabase</span><span>Docker</span><span>AWS</span>
-        </div>
+    <div class="eyebrow">About me</div>
+    <div class="about-top">
+      <div>
+        <h2 class="sec-title">Hi, I'm <span>Maryam</span>.</h2>
+        <p class="bio">I'm a software engineer from Lahore, Pakistan. I started with full-stack web development in 2023, and since 2024 I've focused on AI: agents, voice agents, automations and AI-powered apps. I work remotely with clients through Upwork, where I'm Top Rated Plus with a 100% Job Success score.</p>
       </div>
-      <div class="tl">
-        <div class="item"><div class="when">Nov 2024 – now</div><h3>AI Agent Developer</h3><div class="at">Upwork · Freelance</div><p>AI agents, voice agents, automations and full-stack AI apps for clients. 500+ hours on a large Claude AI application.</p></div>
-        <div class="item"><div class="when">Mar 2024 – May 2026</div><h3>Associate Software Engineer</h3><div class="at">Splendid Mark</div><p>REST APIs, AI features in Python, React frontends with Node.js and Django backends.</p></div>
-        <div class="item"><div class="when">Feb – Aug 2024</div><h3>Software Engineer</h3><div class="at">Techanzy</div><p>Production MERN apps, Python automation scripts and voice AI features.</p></div>
-        <div class="item"><div class="when">2023</div><h3>Trainee &amp; Junior Instructor</h3><div class="at">Knowledge Streams · KICS, UET Lahore</div><p>MERN project management system; taught full-stack web development.</p></div>
+      <div class="facts">
+        <div><small>Location</small>Lahore, Pakistan · Remote</div>
+        <div><small>Experience</small>3+ years</div>
+        <div><small>Education</small>Bachelor's, Virtual University of Pakistan</div>
+        <div><small>Languages</small>English, Urdu</div>
+        <div><small>Availability</small>Freelance · 30+ hrs/week</div>
+        <div><small>Email</small>maryem.mohiyuddin@gmail.com</div>
       </div>
+    </div>
+    <div class="eyebrow" style="margin-top:8px">What I work on</div>
+    <div class="svc">
+      <div class="svc-card"><div class="ic">⚙</div><h3>AI automation</h3><p>Workflows that read, sort, write and decide, connected to your apps and CRM.</p><div class="mini-tags"><span>n8n</span><span>Make</span><span>Zapier</span><span>Python</span></div></div>
+      <div class="svc-card"><div class="ic">◆</div><h3>AI agents</h3><p>Agents that use your tools, APIs and documents to finish multi-step tasks.</p><div class="mini-tags"><span>Claude</span><span>OpenAI</span><span>RAG</span></div></div>
+      <div class="svc-card"><div class="ic">◉</div><h3>Voice AI &amp; chatbots</h3><p>Voice agents and chatbots that answer from your own data.</p><div class="mini-tags"><span>VAPI</span><span>ElevenLabs</span><span>Deepgram</span></div></div>
+      <div class="svc-card"><div class="ic">▣</div><h3>Full-stack AI apps</h3><p>Complete AI products and dashboards, from database to UI.</p><div class="mini-tags"><span>Next.js</span><span>React</span><span>Django</span><span>FastAPI</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <div class="exp">
+      <div class="exp-row"><div class="when">Nov 2024 – now</div><div><h3>AI Agent Developer</h3><div class="at">Upwork · Freelance</div></div><p>AI agents, voice agents and automations for clients. 500+ hours on a large Claude AI application.</p></div>
+      <div class="exp-row"><div class="when">Mar 2024 – May 2026</div><div><h3>Associate Software Engineer</h3><div class="at">Splendid Mark</div></div><p>REST APIs, AI features in Python, React frontends with Node.js and Django.</p></div>
+      <div class="exp-row"><div class="when">Feb – Aug 2024</div><div><h3>Software Engineer</h3><div class="at">Techanzy</div></div><p>Production MERN apps, Python automation and voice AI features.</p></div>
+      <div class="exp-row"><div class="when">2023</div><div><h3>Trainee &amp; Junior Instructor</h3><div class="at">Knowledge Streams · KICS, UET Lahore</div></div><p>MERN project management system; taught full-stack web development.</p></div>
     </div>
   </div>
 </section>
@@ -496,7 +534,7 @@ const grid = document.getElementById('grid'), filters = document.getElementById(
 function render(cat){
   grid.innerHTML = DATA.projects.filter(p => cat==='All' || p.cats.includes(cat)).map(p => `
     <button class="card" data-n="${p.n}">
-      <div class="thumb"><img loading="lazy" src="/${p.imgs[0]}" alt="${esc(p.title)}"></div>
+      <div class="thumb"><img src="/${p.imgs[0]}" alt="${esc(p.title)}"></div>
       <div class="body"><div class="cat">${p.cats.join(' · ')}</div><h3>${esc(p.title)}</h3><p>${esc(p.short)}</p>
       <div class="tags">${p.stack.slice(0,4).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
       <div class="more">${p.imgs.length} screen${p.imgs.length>1?'s':''} · View project →</div></div>
