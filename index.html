@@ -3,288 +3,401 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Maryam Mohiyuddin · AI Agent & Automation Developer</title>
-<meta name="description" content="Maryam Mohiyuddin builds AI agents, voice agents, automations and full-stack AI apps. Top Rated Plus on Upwork, 100% Job Success.">
-<meta property="og:title" content="Maryam Mohiyuddin · AI Agent & Automation Developer">
-<meta property="og:description" content="AI agents, voice agents, automations and full-stack AI apps. Top Rated Plus · 100% Job Success.">
-<meta property="og:image" content="/04-0.jpg">
-<link rel="icon" href="/maryam.jpg">
+<title>Maryam Mohiyuddin · AI & Full-Stack Engineer</title>
+<meta name="description" content="Maryam Mohiyuddin builds AI agents, voice agents, automations and full-stack web apps. Top Rated Plus on Upwork with 100% Job Success.">
+<meta property="og:title" content="Maryam Mohiyuddin · AI & Full-Stack Engineer">
+<meta property="og:description" content="AI agents, voice agents, automations and full-stack web apps. Selected client work.">
+<meta property="og:image" content="/img/risk-0.jpg">
+<link rel="icon" href="/img/maryam.jpg">
 <style>
-@font-face{font-family:Inter;src:url(/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:Outfit;src:url(/outfit-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
-@font-face{font-family:Outfit;src:url(/outfit-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
-:root{--bg:#0B0C10;--bg2:#12141A;--card:#161921;--line:#232733;--ink:#F2F3F5;--mid:#A3A8B3;--soft:#6F7480;--acc:#8B7CF6;--acc2:#B4A9FF}
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-latin-wght-italic.woff2) format('woff2');font-weight:300 900;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Mono;src:url(/fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--paper:#F4F1EA;--paper2:#ECE7DC;--card:#FBF9F4;--ink:#16150F;--ink2:#3B3932;--mid:#6E6A60;--line:#D9D2C3;--acc:#C2410C;--accbg:#F6E3D6;--dark:#15140F}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.1}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-section{padding:96px 0}
-.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:600;margin-bottom:14px}
-.sec-title{font-size:clamp(30px,4vw,42px);margin-bottom:12px}
-.sec-title span{color:var(--acc)}
-.sec-sub{color:var(--mid);max-width:560px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s}
-.btn.primary{background:var(--acc);color:#0B0C10}
-.btn.primary:hover{background:var(--acc2)}
-.btn.ghost{border:1px solid var(--line);color:var(--ink)}
-.btn.ghost:hover{border-color:var(--acc)}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.serif{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto;letter-spacing:-.02em}
+.mono{font-family:Mono,ui-monospace,monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+em{font-style:italic;color:var(--acc)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(244,241,234,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:italic 600 15px Fraunces,serif}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--ink2)}
+.nav ul a:hover{color:var(--acc)}
+.avail{display:flex;align-items:center;gap:8px;font-size:13px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.avail b{width:8px;height:8px;border-radius:50%;background:#2F9E44;box-shadow:0 0 0 4px rgba(47,158,68,.15)}
 
 /* hero */
-.hero{padding:110px 0 70px;text-align:center}
-.avatar{width:176px;height:176px;border-radius:50%;margin:0 auto 28px;padding:5px;background:conic-gradient(from 200deg,var(--acc),#3a3460,var(--acc));}
-.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--bg);display:block}
-.hero h1{font-size:clamp(40px,6vw,64px)}
-.hero h1 span{color:var(--acc)}
-.role{font-size:clamp(18px,2.2vw,22px);color:var(--ink);margin-top:10px;font-weight:500}
-.lead{color:var(--mid);max-width:620px;margin:16px auto 30px}
-.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.badges{display:flex;justify-content:center;gap:0;margin:56px auto 0;max-width:760px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}
-.badges div{flex:1;padding:18px 10px;border-left:1px solid var(--line)}
-.badges div:first-child{border-left:0}
-.badges b{display:block;font-family:Outfit;font-size:22px}
-.badges span{font-size:13px;color:var(--soft)}
+.hero{padding:72px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1fr 340px;gap:64px;align-items:end}
+.kicker{display:flex;gap:14px;align-items:center;color:var(--mid);margin-bottom:28px}
+.kicker span{width:36px;height:1px;background:var(--mid)}
+h1{font-family:Fraunces,Georgia,serif;font-weight:380;font-size:clamp(44px,6.6vw,88px);line-height:1.02;letter-spacing:-.035em}
+h1 em{font-weight:420}
+.hero p.lead{font-size:19px;color:var(--ink2);max-width:600px;margin:28px 0 36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:.2s}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--acc);border-color:var(--acc)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+.portrait{position:relative}
+.portrait .ph{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--paper2)}
+.portrait .ph img{width:100%;height:100%;object-fit:cover}
+.portrait .tag{position:absolute;left:-28px;bottom:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(22,21,15,.08)}
+.portrait .tag b{display:block;font-size:15px}
+.portrait .tag small{color:var(--mid);font-size:13px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);margin-top:64px}
+.facts div{padding:20px 20px 0 0}
+.facts b{display:block;font:400 34px/1.1 Fraunces,serif;letter-spacing:-.02em}
+.facts span{color:var(--mid);font-size:14px}
+
+/* section heads */
+section{padding:104px 0}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px}
+.shead h2{font-family:Fraunces,Georgia,serif;font-weight:380;font-size:clamp(34px,4.4vw,56px);line-height:1.05;letter-spacing:-.03em}
+.shead p{color:var(--mid);max-width:380px;font-size:15px}
+.num{color:var(--acc);margin-bottom:14px;display:block}
+
+/* work index */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{font:500 14px Inter,sans-serif;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink2);cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--ink)}
+.filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.index{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:64px 1.3fr 1fr 1.1fr 40px;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);cursor:pointer;transition:padding .25s;width:100%;background:none;border-left:0;border-right:0;border-top:0;text-align:left;font:inherit;color:inherit}
+.row:hover{padding-left:12px}
+.row:hover .rt{color:var(--acc)}
+.row .rn{color:var(--mid)}
+.row .rt{min-width:0;overflow-wrap:anywhere;font:400 26px/1.15 Fraunces,serif;letter-spacing:-.02em;transition:color .2s}
+.row .rk{color:var(--ink2);font-size:15px}
+.row .rs{color:var(--mid);font-size:13px}
+.row .ra{font-size:20px;transition:transform .25s}
+.row:hover .ra{transform:translateX(4px)}
+.peek{position:fixed;width:360px;pointer-events:none;z-index:40;opacity:0;transform:scale(.96);transition:opacity .2s,transform .2s;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(22,21,15,.25);border:1px solid var(--line);background:#fff}
+.peek.on{opacity:1;transform:scale(1)}
+.peek img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+
+/* case studies */
+.cases{background:var(--dark);color:#EFEBE1}
+.cases .shead p{color:#9C978B}
+.case{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;padding:56px 0;border-top:1px solid #2E2C25;align-items:center}
+.case:nth-child(even) .shot{order:2}
+.frame{background:#22211B;border:1px solid #34322A;border-radius:14px;overflow:hidden;cursor:zoom-in}
+.frame .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid #34322A}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#45423A}
+.frame .view{aspect-ratio:16/10;overflow:hidden;background:#fff}
+.frame .view img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .5s}
+.frame:hover .view img{transform:scale(1.025)}
+.thumbs{display:flex;gap:8px;margin-top:12px}
+.thumbs button{flex:1;aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid #34322A;opacity:.55;cursor:pointer;padding:0;background:#fff;transition:.2s}
+.thumbs button.on,.thumbs button:hover{opacity:1;border-color:#EFEBE1}
+.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.case .k{color:#E9926A}
+.case h3{font:380 44px/1.05 Fraunces,serif;letter-spacing:-.03em;margin:10px 0 16px}
+.case p{color:#B9B4A8}
+.case ul{list-style:none;margin:22px 0;border-top:1px solid #2E2C25}
+.case li{padding:10px 0;border-bottom:1px solid #2E2C25;font-size:15px;color:#D8D3C7;display:flex;gap:12px}
+.case li::before{content:"→";color:#E9926A}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:Mono,monospace;font-size:11.5px;padding:5px 10px;border-radius:6px;border:1px solid var(--line);color:var(--ink2)}
+.cases .chips span{border-color:#3A382F;color:#CFCABE}
+.case .acts{display:flex;gap:18px;margin-top:22px;font-size:14px;font-weight:600}
+.case .acts a,.case .acts button{color:#EFEBE1;border-bottom:1px solid #6B675C;padding-bottom:2px;background:none;border-top:0;border-left:0;border-right:0;font:inherit;cursor:pointer}
+.case .acts a:hover,.case .acts button:hover{color:#E9926A;border-color:#E9926A}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:.25s;text-align:left;font:inherit;color:inherit;padding:0}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(22,21,15,.08);border-color:#C9C0AE}
+.card .cv{aspect-ratio:16/10;overflow:hidden;background:#fff;border-bottom:1px solid var(--line)}
+.card .cv img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.card .cv.code{font-variant-ligatures:none;background:#1B1A15;padding:18px;color:#D6D1C4;font:11.5px/1.55 Mono,monospace;white-space:pre;overflow:hidden;position:relative}
+.card .cv.code::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(transparent,#1B1A15)}
+.card .cb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card .ck{color:var(--acc)}
+.card h4{font:400 24px/1.15 Fraunces,serif;letter-spacing:-.02em;margin:8px 0 8px}
+.card p{color:var(--mid);font-size:14.5px;flex:1}
+.card .chips{margin-top:16px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.svc div{padding:28px 24px 8px 0;border-right:1px solid var(--line);margin-right:24px}
+.svc div:last-child{border:0;margin:0}
+.svc h4{font:400 26px/1.15 Fraunces,serif;margin:14px 0 10px;letter-spacing:-.02em}
+.svc p{color:var(--mid);font-size:15px}
+.svc .chips{margin-top:16px}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;margin-top:40px}
-.about-text p{color:var(--mid);margin-bottom:14px}
-.about-text p strong{color:var(--ink);font-weight:600}
-.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.skills span{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);color:var(--ink)}
-.tl{border-left:1px solid var(--line);padding-left:24px}
-.tl .item{position:relative;margin-bottom:24px}
-.tl .item::before{content:"";position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
-.tl .when{font-size:13px;color:var(--acc2)}
-.tl h3{font-size:18px;margin:2px 0}
-.tl .at{font-size:14px;color:var(--soft)}
-.tl p{font-size:14px;color:var(--mid);margin-top:4px}
-
-/* projects */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:32px 0 28px}
-.filters button{font:inherit;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mid);cursor:pointer}
-.filters button.on{background:var(--acc);border-color:var(--acc);color:#0B0C10;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.25s;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit}
-.card:hover{transform:translateY(-4px);border-color:#3a3f52}
-.card .thumb{aspect-ratio:16/10;background:#0E1016;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;border-bottom:1px solid var(--line)}
-.card .thumb img{max-width:100%;max-height:100%;image-rendering:auto;width:auto;height:auto;object-fit:contain;display:block;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.45);transition:.4s}
-.card:hover .thumb img{transform:scale(1.04)}
-.card .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
-.card .cat{font-size:12px;color:var(--acc2);font-weight:600;letter-spacing:.04em}
-.card h3{font-size:19px;margin:6px 0 6px}
-.card p{font-size:14px;color:var(--mid);flex:1}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tags span{font-size:12px;padding:3px 9px;border-radius:6px;background:#1E2230;color:#C9CDD6}
-.card .more{font-size:13px;color:var(--acc2);margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.about .txt p{font-size:18px;color:var(--ink2);margin-bottom:18px}
+.about .txt p:first-child{font:380 30px/1.3 Fraunces,serif;color:var(--ink);letter-spacing:-.02em}
+.dl{display:grid;grid-template-columns:140px 1fr;border-top:1px solid var(--line);margin-top:28px}
+.dl dt,.dl dd{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.dl dt{color:var(--mid)}
+.tl{border-top:1px solid var(--ink)}
+.tl div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.tl .when{color:var(--mid)}
+.tl b{font:400 22px/1.2 Fraunces,serif;letter-spacing:-.01em;display:block}
+.tl small{color:var(--acc);font-size:14px}
+.tl p{color:var(--mid);font-size:14.5px;margin-top:6px}
 
 /* reviews */
-.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
-.review{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
-.stars{color:#F5B83D;letter-spacing:2px;font-size:15px}
-.review q{display:block;font-size:17px;margin:12px 0 14px;quotes:"“" "”"}
-.review small{color:var(--soft);font-size:13px}
+.revs{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px}
+.rev q{display:block;font:380 23px/1.35 Fraunces,serif;letter-spacing:-.01em;quotes:"“" "”"}
+.rev .by{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mid);gap:12px}
+.stars{color:var(--acc);letter-spacing:3px}
 
 /* contact */
-.contact{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
-.contact h2{font-size:clamp(30px,4vw,42px)}
-.contact p{color:var(--mid);margin-top:10px}
-.links{display:flex;flex-direction:column;gap:12px}
-.links a{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);transition:.2s}
-.links a:hover{border-color:var(--acc)}
-.links small{color:var(--soft);display:block;font-size:12px}
-footer{padding:40px 0;color:var(--soft);font-size:13px;text-align:center}
+.cta{background:var(--dark);color:#EFEBE1;border-radius:28px;padding:80px 64px;display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:end}
+.cta h2{font:380 clamp(40px,5.4vw,72px)/1.02 Fraunces,serif;letter-spacing:-.035em}
+.cta h2 em{color:#E9926A}
+.cta p{color:#B9B4A8;margin-top:18px;max-width:460px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #36342C;font-size:17px;transition:.2s}
+.links a:first-child{border-top:1px solid #36342C}
+.links a small{display:block;color:#8E897D;font-size:12px}
+.links a:hover{color:#E9926A;padding-left:6px}
+footer{padding:36px 0 48px;color:var(--mid);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 /* modal */
-.modal{position:fixed;inset:0;background:rgba(5,6,9,.86);display:none;z-index:50;overflow:auto;padding:40px 20px}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(14,13,10,.72);backdrop-filter:blur(6px);display:none;overflow:auto;padding:32px 20px}
 .modal.open{display:block}
-.mbox{max-width:980px;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.mhead{padding:28px 32px 10px;display:flex;justify-content:space-between;gap:20px}
-.mhead h3{font-size:30px}
-.mhead .role2{color:var(--soft);font-size:14px;margin-top:6px}
-.x{background:none;border:1px solid var(--line);color:var(--ink);width:40px;height:40px;border-radius:10px;font-size:20px;cursor:pointer;flex:none}
-.mimgs{padding:16px 32px;display:grid;gap:14px}
-.mimgs.small{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));align-items:start}.mimgs.small img{max-width:420px;margin:0 auto}
-.mimgs img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
-.mtext{padding:8px 32px 32px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
-.mtext p{color:var(--mid)}
-.mtext h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);margin:18px 0 8px}
-.mtext ul{list-style:none}
-.mtext li{color:var(--mid);font-size:15px;padding-left:16px;position:relative;margin-bottom:6px}
-.mtext li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:2px;background:var(--acc)}
-.result{background:#1A1730;border:1px solid #2D2756;border-radius:10px;padding:14px 16px;color:#D9D4FF;font-size:15px;margin-top:18px}
-.verify{display:inline-block;margin-top:16px;font-size:14px;color:var(--acc2)}
+.mbox{max-width:1080px;margin:0 auto;background:var(--paper);border-radius:22px;overflow:hidden}
+.mtop{display:flex;justify-content:space-between;align-items:start;gap:24px;padding:32px 40px 20px}
+.mtop h3{font:380 46px/1.03 Fraunces,serif;letter-spacing:-.03em;margin-top:8px}
+.x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;cursor:pointer}
+.x:hover{border-color:var(--ink)}
+.stage{margin:0 40px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
+.stage img{width:100%;max-height:72vh;object-fit:contain;object-position:top;background:#fff}
+.stage .nv{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(251,249,244,.95);cursor:pointer;font-size:18px}
+.stage .prev{left:12px}.stage .next{right:12px}
+.mthumbs{display:flex;gap:8px;margin:12px 40px 0;overflow-x:auto}
+.mthumbs button{flex:0 0 120px;aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid var(--line);opacity:.55;cursor:pointer;padding:0;background:#fff}
+.mthumbs button.on{opacity:1;border-color:var(--ink)}
+.mthumbs img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.codebox{font-variant-ligatures:none;margin:0 40px;background:#1B1A15;color:#D6D1C4;border-radius:14px;padding:24px;font:13px/1.6 Mono,monospace;white-space:pre;overflow:auto}
+.codebox .lbl{color:#E9926A;display:block;margin-bottom:12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.mbody{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;padding:32px 40px 44px}
+.mbody p{font-size:17px;color:var(--ink2)}
+.out{margin-top:22px;padding:18px 20px;background:var(--accbg);border-radius:12px;color:#7A2A08;font-size:15px}
+.mbody h5{margin:0 0 10px;color:var(--mid)}
+.mbody ul{list-style:none;border-top:1px solid var(--line);margin-bottom:24px}
+.mbody li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:10px}
+.mbody li::before{content:"→";color:var(--acc)}
+.mbody .live{display:inline-block;margin-top:18px;font-weight:600;border-bottom:1px solid var(--ink)}
+.mbody .live:hover{color:var(--acc);border-color:var(--acc)}
 
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact,.mtext{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}}
-@media(max-width:600px){section{padding:72px 0}.grid{grid-template-columns:1fr}.badges{flex-wrap:wrap}.badges div{flex:1 1 50%;border-left:0;border-top:1px solid var(--line)}.contact{padding:32px 22px}.mhead,.mimgs{padding-left:18px;padding-right:18px}.mtext{padding:8px 18px 24px}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
 
-.about-top{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start;margin-bottom:48px}
-.bio{color:var(--mid);font-size:17px;margin-top:6px}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.facts div{background:var(--card);padding:14px 16px;font-size:15px}
-.facts small{display:block;font-size:12px;color:var(--soft);margin-bottom:2px}
-.about-top .sec-sub{margin:0}
-.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.svc-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.25s}
-.svc-card:hover{border-color:#3a3f52;transform:translateY(-3px)}
-.svc-card .ic{width:40px;height:40px;border-radius:10px;background:#1E1B33;color:var(--acc2);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:16px}
-.svc-card h3{font-size:18px;margin-bottom:8px}
-.svc-card p{font-size:14px;color:var(--mid)}
-.mini-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.mini-tags span{font-size:12px;padding:3px 9px;border-radius:6px;background:#1E2230;color:#C9CDD6}
-.exp{border-top:1px solid var(--line);margin-top:14px}
-.exp-row{display:grid;grid-template-columns:170px 300px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.exp-row .when{font-size:14px;color:var(--acc2)}
-.exp-row h3{font-size:18px}
-.exp-row .at{font-size:14px;color:var(--soft)}
-.exp-row p{font-size:15px;color:var(--mid)}
-@media(max-width:900px){.about-top{grid-template-columns:1fr;gap:12px}.svc{grid-template-columns:repeat(2,1fr)}.exp-row{grid-template-columns:1fr;gap:4px}}
-@media(max-width:600px){.svc{grid-template-columns:1fr}}
+@media(max-width:1000px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:360px}.case,.about,.cta,.mbody{grid-template-columns:1fr}.case:nth-child(even) .shot{order:0}.grid{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:repeat(2,1fr)}.svc div{border:0;margin:0}.row{grid-template-columns:44px 1fr 40px}.row .rk,.row .rs{display:none}.nav ul{display:none}.peek{display:none}}
+@media(max-width:640px){.wrap{padding:0 20px}section{padding:72px 0}.facts{grid-template-columns:repeat(2,1fr)}.grid,.svc,.revs{grid-template-columns:1fr}.shead{flex-direction:column;align-items:start}.case h3{font-size:34px}.cta{padding:48px 26px;border-radius:20px}.mtop,.mbody{padding-left:20px;padding-right:20px}.stage,.mthumbs,.codebox{margin-left:20px;margin-right:20px}.mtop h3{font-size:32px}.portrait .tag{left:12px}.avail span{display:none}.tl div,.dl{grid-template-columns:1fr}.tl div{gap:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header class="hero wrap">
-  <div class="avatar"><img src="/maryam.jpg" alt="Maryam Mohiyuddin"></div>
-  <h1>Maryam <span>Mohiyuddin</span></h1>
-  <div class="role">AI Agent &amp; Automation Developer</div>
-  <p class="lead">I build AI agents, voice agents and full-stack AI apps that connect to your data, tools and CRM, and actually do the work. Claude, n8n, Python, Next.js.</p>
-  <div class="ctas">
-    <a class="btn primary" href="#work">View my work →</a>
-    <a class="btn ghost" href="mailto:maryem.mohiyuddin@gmail.com">Email me</a>
+<nav class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top"><i>m</i>Maryam Mohiyuddin</a>
+  <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+  <a class="avail" href="#contact"><b></b><span>Available for new projects</span></a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker mono"><span></span>AI &amp; Full-Stack Engineer · Lahore, working worldwide</div>
+      <h1>I build AI agents, voice agents and the <em>apps around them</em>.</h1>
+      <p class="lead">From the model and the prompts to the database, dashboard and integrations. Below is a selection of client work: AI platforms, automations, SaaS products and data dashboards.</p>
+      <div class="btns"><a class="btn solid" href="#work">See the work ↓</a><a class="btn line" href="mailto:maryem.mohiyuddin@gmail.com">maryem.mohiyuddin@gmail.com</a></div>
+    </div>
+    <div class="portrait">
+      <div class="ph"><img src="/img/maryam.jpg" alt="Maryam Mohiyuddin"></div>
+      <div class="tag"><b>Top Rated Plus</b><small>on Upwork · top 3% of talent</small></div>
+    </div>
   </div>
-  <div class="badges">
-    <div><b>Top Rated Plus</b><span>Upwork · top 3%</span></div>
-    <div><b>100%</b><span>Job Success</span></div>
+  <div class="facts">
+    <div><b>100%</b><span>Job Success on Upwork</span></div>
     <div><b>$50K+</b><span>earned on Upwork</span></div>
     <div><b>2,226</b><span>hours delivered</span></div>
+    <div><b id="count">18</b><span>projects in this portfolio</span></div>
   </div>
-</header>
+</div></header>
 
-<section id="about">
-  <div class="wrap">
-    <div class="eyebrow">About me</div>
-    <div class="about-top">
-      <div>
-        <h2 class="sec-title">Hi, I'm <span>Maryam</span>.</h2>
-        <p class="bio">I'm a software engineer from Lahore, Pakistan. I started with full-stack web development in 2023, and since 2024 I've focused on AI: agents, voice agents, automations and AI-powered apps. I work remotely with clients through Upwork, where I'm Top Rated Plus with a 100% Job Success score.</p>
-      </div>
-      <div class="facts">
-        <div><small>Location</small>Lahore, Pakistan · Remote</div>
-        <div><small>Experience</small>3+ years</div>
-        <div><small>Education</small>Bachelor's, Virtual University of Pakistan</div>
-        <div><small>Languages</small>English, Urdu</div>
-        <div><small>Availability</small>Freelance · 30+ hrs/week</div>
-        <div><small>Email</small>maryem.mohiyuddin@gmail.com</div>
-      </div>
+<section id="work" style="padding-top:56px"><div class="wrap">
+  <div class="shead reveal"><div><span class="num mono">01 · Index</span><h2>Selected work</h2></div><p>Every project below is real client work. Hover a row to preview it, click to open the screens and details.</p></div>
+  <div class="filters" id="filters"></div>
+  <div class="index" id="index"></div>
+</div></section>
+<div class="peek" id="peek"><img alt=""></div>
+
+<section class="cases" id="cases"><div class="wrap">
+  <div class="shead reveal"><div><span class="num mono" style="color:#E9926A">02 · Case studies</span><h2>A closer look</h2></div><p>Five products in more depth: what the client needed, what I built and how it works.</p></div>
+  <div id="caselist"></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <div class="shead reveal"><div><span class="num mono">03 · More projects</span><h2>Also built</h2></div><p>Automations, voice and SMS agents, dashboards and web apps.</p></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="services" style="padding-top:24px"><div class="wrap">
+  <div class="shead reveal"><div><span class="num mono">04 · Services</span><h2>What I can build for you</h2></div></div>
+  <div class="svc reveal">
+    <div><span class="mono" style="color:var(--acc)">01</span><h4>AI agents &amp; chat</h4><p>Agents that answer from your documents and data, use your tools and APIs, and finish multi-step tasks.</p><div class="chips"><span>Claude</span><span>OpenAI</span><span>RAG</span></div></div>
+    <div><span class="mono" style="color:var(--acc)">02</span><h4>Voice &amp; SMS agents</h4><p>Phone and text agents that answer, book appointments and transfer calls, connected to your calendar and CRM.</p><div class="chips"><span>VAPI</span><span>ElevenLabs</span><span>Twilio</span></div></div>
+    <div><span class="mono" style="color:var(--acc)">03</span><h4>Automations</h4><p>Workflows that write, post, sort and report on their own, across the apps you already use.</p><div class="chips"><span>n8n</span><span>Make</span><span>Python</span></div></div>
+    <div><span class="mono" style="color:var(--acc)">04</span><h4>Web apps &amp; dashboards</h4><p>Complete SaaS products, admin panels and analytics dashboards, from database to interface.</p><div class="chips"><span>Next.js</span><span>React</span><span>Django</span></div></div>
+  </div>
+</div></section>
+
+<section id="about" style="padding-top:24px"><div class="wrap">
+  <div class="shead reveal"><div><span class="num mono">05 · About</span><h2>About me</h2></div></div>
+  <div class="about reveal">
+    <div class="txt">
+      <p>I'm Maryam, a software engineer from Lahore, Pakistan.</p>
+      <p>I started with full-stack web development in 2023, and since 2024 I've focused on AI: agents, voice agents, automations and AI-powered apps. I work remotely with clients through Upwork, where I'm Top Rated Plus with a 100% Job Success score.</p>
+      <dl class="dl">
+        <dt>Location</dt><dd>Lahore, Pakistan · remote</dd>
+        <dt>Experience</dt><dd>3+ years</dd>
+        <dt>Education</dt><dd>Bachelor's, Virtual University of Pakistan</dd>
+        <dt>Languages</dt><dd>English, Urdu</dd>
+        <dt>Availability</dt><dd>Freelance · 30+ hrs/week</dd>
+      </dl>
     </div>
-    <div class="eyebrow" style="margin-top:8px">What I work on</div>
-    <div class="svc">
-      <div class="svc-card"><div class="ic">⚙</div><h3>AI automation</h3><p>Workflows that read, sort, write and decide, connected to your apps and CRM.</p><div class="mini-tags"><span>n8n</span><span>Make</span><span>Zapier</span><span>Python</span></div></div>
-      <div class="svc-card"><div class="ic">◆</div><h3>AI agents</h3><p>Agents that use your tools, APIs and documents to finish multi-step tasks.</p><div class="mini-tags"><span>Claude</span><span>OpenAI</span><span>RAG</span></div></div>
-      <div class="svc-card"><div class="ic">◉</div><h3>Voice AI &amp; chatbots</h3><p>Voice agents and chatbots that answer from your own data.</p><div class="mini-tags"><span>VAPI</span><span>ElevenLabs</span><span>Deepgram</span></div></div>
-      <div class="svc-card"><div class="ic">▣</div><h3>Full-stack AI apps</h3><p>Complete AI products and dashboards, from database to UI.</p><div class="mini-tags"><span>Next.js</span><span>React</span><span>Django</span><span>FastAPI</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow">Experience</div>
-    <div class="exp">
-      <div class="exp-row"><div class="when">Nov 2024 – now</div><div><h3>AI Agent Developer</h3><div class="at">Upwork · Freelance</div></div><p>AI agents, voice agents and automations for clients. 500+ hours on a large Claude AI application.</p></div>
-      <div class="exp-row"><div class="when">Mar 2024 – May 2026</div><div><h3>Associate Software Engineer</h3><div class="at">Splendid Mark</div></div><p>REST APIs, AI features in Python, React frontends with Node.js and Django.</p></div>
-      <div class="exp-row"><div class="when">Feb – Aug 2024</div><div><h3>Software Engineer</h3><div class="at">Techanzy</div></div><p>Production MERN apps, Python automation and voice AI features.</p></div>
-      <div class="exp-row"><div class="when">2023</div><div><h3>Trainee &amp; Junior Instructor</h3><div class="at">Knowledge Streams · KICS, UET Lahore</div></div><p>MERN project management system; taught full-stack web development.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="work" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap">
-    <div class="eyebrow">Selected work</div>
-    <h2 class="sec-title">My <span>projects</span></h2>
-    <p class="sec-sub">Real client projects. Most are listed on my verified Upwork profile. Click a project to see the screens.</p>
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="grid"></div>
-  </div>
-</section>
-
-<section id="reviews">
-  <div class="wrap">
-    <div class="eyebrow">Client feedback</div>
-    <h2 class="sec-title">What clients <span>say</span></h2>
-    <p class="sec-sub">From completed jobs on Upwork.</p>
-    <div class="reviews" id="reviews-list"></div>
-  </div>
-</section>
-
-<section id="contact" style="padding-top:0">
-  <div class="wrap">
-    <div class="contact">
-      <div>
-        <div class="eyebrow">Get in touch</div>
-        <h2>Tell me what you want your AI to do.</h2>
-        <p>I'll tell you the best way to build it. I usually reply within a few hours.</p>
-      </div>
-      <div class="links">
-        <a href="mailto:maryem.mohiyuddin@gmail.com"><span><small>Email</small>maryem.mohiyuddin@gmail.com</span><span>→</span></a>
-        <a href="https://www.upwork.com/freelancers/~01e7e5111c42a93c25" target="_blank" rel="noopener"><span><small>Upwork</small>Top Rated Plus profile</span><span>↗</span></a>
-        <a href="https://www.linkedin.com/in/maryemmohiyuddin/" target="_blank" rel="noopener"><span><small>LinkedIn</small>linkedin.com/in/maryemmohiyuddin</span><span>↗</span></a>
-      </div>
+    <div class="tl">
+      <div><span class="when mono">Nov 2024 – now</span><span><b>AI Agent Developer</b><small>Upwork · Freelance</small><p>AI agents, voice agents and automations for clients. 500+ hours on a large Claude AI application.</p></span></div>
+      <div><span class="when mono">Mar 2024 – May 2026</span><span><b>Associate Software Engineer</b><small>Splendid Mark</small><p>REST APIs, AI features in Python, React frontends with Node.js and Django.</p></span></div>
+      <div><span class="when mono">Feb – Aug 2024</span><span><b>Software Engineer</b><small>Techanzy</small><p>Production MERN apps, Python automation and voice AI features.</p></span></div>
+      <div><span class="when mono">2023</span><span><b>Trainee &amp; Junior Instructor</b><small>Knowledge Streams · KICS, UET Lahore</small><p>MERN project management system; taught full-stack web development.</p></span></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<footer>© 2026 Maryam Mohiyuddin · Lahore, Pakistan · Working remotely worldwide</footer>
+<section id="reviews" style="padding-top:24px"><div class="wrap">
+  <div class="shead reveal"><div><span class="num mono">06 · Reviews</span><h2>What clients say</h2></div><p>From completed jobs on Upwork.</p></div>
+  <div class="revs" id="revs"></div>
+</div></section>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true">
-  <div class="mbox">
-    <div class="mhead"><div><div class="eyebrow" id="m-cat" style="margin:0 0 6px"></div><h3 id="m-title"></h3><div class="role2" id="m-role"></div></div><button class="x" id="m-close" aria-label="Close">×</button></div>
-    <div class="mimgs" id="m-imgs"></div>
-    <div class="mtext">
-      <div><p id="m-sum"></p><div class="result" id="m-out"></div><a class="verify" href="https://www.upwork.com/freelancers/~01e7e5111c42a93c25" target="_blank" rel="noopener">Verify on my Upwork portfolio ↗</a></div>
-      <div><h4 style="margin-top:0">What I built</h4><ul id="m-did"></ul><h4>Stack</h4><div class="tags" id="m-stack"></div></div>
+<section id="contact" style="padding-top:24px"><div class="wrap">
+  <div class="cta reveal">
+    <div><span class="mono" style="color:#E9926A">07 · Contact</span><h2 style="margin-top:14px">Have a project in mind? <em>Let's talk.</em></h2><p>Tell me what you want to build. I'll reply with how I'd approach it, usually within a few hours.</p></div>
+    <div class="links">
+      <a href="mailto:maryem.mohiyuddin@gmail.com"><span><small>Email</small>maryem.mohiyuddin@gmail.com</span><span>→</span></a>
+      <a href="https://www.upwork.com/freelancers/~01e7e5111c42a93c25" target="_blank" rel="noopener"><span><small>Upwork</small>Top Rated Plus profile</span><span>↗</span></a>
+      <a href="https://www.linkedin.com/in/maryemmohiyuddin/" target="_blank" rel="noopener"><span><small>LinkedIn</small>linkedin.com/in/maryemmohiyuddin</span><span>↗</span></a>
     </div>
   </div>
-</div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Maryam Mohiyuddin</span><span>AI &amp; Full-Stack Engineer · Lahore, Pakistan · Remote worldwide</span></div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title"><div class="mbox">
+  <div class="mtop"><div><span class="mono" id="m-kind" style="color:var(--acc)"></span><h3 id="m-title"></h3></div><button class="x" id="m-close" aria-label="Close">×</button></div>
+  <div id="m-media"></div>
+  <div class="mbody">
+    <div><p id="m-sum"></p><div class="out" id="m-out"></div><div id="m-link"></div></div>
+    <div><h5 class="mono">What I built</h5><ul id="m-did"></ul><h5 class="mono">Stack</h5><div class="chips" id="m-stack"></div></div>
+  </div>
+</div></div>
 
 <script>
-const DATA = {"projects": [{"n": "T", "title": "Predictive AI Trading Platform", "short": "A trained LLM that predicts markets: Polymarket events, crypto, Forex, lottery, social sentiment and geopolitical forecasts, all from one chat.", "summary": "Luxcrypta: a predictive AI trading platform. Users chat with a trained LLM that pulls live market data and returns predictions and trading decisions with reasoning.", "role": "AI App Developer: LLM integration, prediction modules, Python and APIs", "did": ["Prediction markets: Polymarket events with one-click Predict and Place Bet", "Crypto prices and Fear & Greed index with Analyze and Predict per coin", "Forex exchange, Texas Lottery, social sentiment, geopolitical and AstroGenesis forecast modules", "Trained LLM that returns a trading decision (e.g. STRONG BUY) with its reasoning", "Run Data Simulations, CodonGlass logic processor and secure API modules", "Chat with web search, file and image upload, and voice input"], "stack": ["Trained LLM", "Polymarket", "Crypto APIs", "Forex", "Python", "Voice input"], "outcome": "Complex market data turned into one conversation: ask about any market and get a prediction with the reasoning behind it.", "cats": ["AI agents", "Prediction markets"], "imgs": ["trade-polymarket.jpg", "trade-modules.jpg", "trade-chat.jpg", "trade-btc.jpg", "trade-llm.jpg", "trade-decision.jpg"]}, {"n": "F", "title": "Financial CIO/CRO Agent Platform", "short": "A Risk Manifesto: an AI Chief Risk Officer for investment teams. Ask about a portfolio and get structural risk, stress scenarios and hidden concentrations.", "summary": "A Risk Manifesto (ariskmanifesto.com) is an AI agent platform for CIOs, CROs and portfolio teams. A Chief Risk Officer agent answers questions about a portfolio, while a live risk pane shows the base scenario, ten stress scenarios and twelve dependency themes behind it.", "role": "AI Platform Developer: Claude agent, risk engine integration and full-stack app", "did": ["Chief Risk Officer chat agent that answers in plain language about the loaded portfolio", "Risk Analysis pane: CRO observation, standing risk concentrations and key metrics", "10 stress scenarios, e.g. Taiwan blockade, DRC minerals, Hormuz supply, AI data-center buildout", "12 dependency themes, e.g. leading-edge foundry, grid equipment, cobalt, maritime corridors", "Agent answers open the matching scenario or theme in the side pane", "Portfolio switching, compare view, downloads and scenario records"], "stack": ["Claude", "AI agents", "Risk engine", "Knowledge graph", "Full-stack"], "outcome": "Finance teams see where a portfolio is really concentrated and how shocks spread through it, by asking an agent instead of reading reports.", "cats": ["AI agents", "Full-stack"], "imgs": ["fin-cro-chat.jpg", "fin-base.jpg", "fin-theme.jpg", "fin-scenarios.jpg"], "link": "https://ariskmanifesto.com/"}, {"n": "06", "title": "Voice AI Chatbot", "short": "Speak a question, hear the answer. Deepgram for speech-to-text, a retrieval chatbot, ElevenLabs for the voice.", "summary": "A chatbot people talk to instead of type to: spoken questions in, natural spoken answers out, in real time.", "role": "AI Developer: NLP, voice AI, APIs and web development", "did": ["Speech-to-text with Deepgram", "Chatbot response generation", "Natural voice output with ElevenLabs", "Real-time flow tuned to feel clear and responsive"], "stack": ["Deepgram", "ElevenLabs", "NLP", "APIs", "Web app"], "outcome": "A simple two-way voice experience, with several services working together in real time.", "cats": ["Voice AI"], "imgs": ["06-0.jpg", "06-1.jpg"]}, {"n": "A", "title": "Autism Scout", "short": "An AI support tool for families: ask questions in your own words, build an editable action plan and vet ABA providers.", "summary": "Autism Scout (autismscout.com) is an AI support web app for people supporting someone with autism. Parents ask questions in their own words, build an editable action plan and save practical next steps.", "role": "AI web app: chat assistant, accounts and subscriptions", "did": ["AI chat assistant for meltdowns, routines, school/IEP and therapy questions", "Editable action plans and saved conversations across devices", "ABA provider checklist and paid Vetting System workbook", "Free and Pro plans with daily reply limits"], "stack": ["AI chat", "Web app", "Accounts", "Subscriptions"], "outcome": "Live product at autismscout.com.", "cats": ["Full-stack", "AI agents"], "imgs": ["autism-hero.jpg", "autism-features.jpg", "autism-aba.jpg"], "link": "https://autismscout.com/"}, {"n": "X", "title": "Axora", "short": "A trading journal platform like TradeZella: connect your accounts, journal trades automatically and get AI coaching on your stats.", "summary": "Axora is a trading journal and analytics platform in the style of TradeZella. Traders connect their accounts and vaults, trades are journaled automatically, and they analyse their stats, test their edge and get insights from an AI trading coach.", "role": "Full-stack developer: web app, subscriptions and admin dashboard", "did": ["Connections to different trading accounts and vaults", "Automated trade journaling and trading stats analysis", "AI trading coach with insights", "Challenges and achievements to make trading rewarding", "Pro and Basic plans with Stripe checkout", "Admin dashboard: subscriptions, revenue and user list"], "stack": ["Full-stack", "Trading APIs", "AI coach", "Stripe", "Admin dashboard"], "outcome": "Traders see all their accounts, trades and stats in one place, with AI feedback on how to improve.", "cats": ["Full-stack", "AI agents"], "imgs": ["axora-dash.jpg", "axora-landing.jpg", "axora-journal.jpg", "axora-pricing.jpg", "axora-checkout.jpg", "axora-login.jpg", "axora-users.jpg"], "small": true}, {"n": "B", "title": "BooLearning", "short": "A language-learning platform for French, English and Spanish, with a student LMS and a full admin panel.", "summary": "BooLearning is an education platform for learning French, English and Spanish. Students follow courses, learning plans and real-life scenarios; admins manage teachers, students, courses, subscriptions and all website content from one dashboard.", "role": "Full-stack developer: student LMS, admin panel and subscriptions", "did": ["Student LMS: course progress, learning plans, real-life scenarios and modules", "Instructor-led packages with discounted pricing and booking", "Admin: teachers, students, courses and content management", "Subscriptions: packages, promo codes, transactions and newsletter list", "Website CMS for navbar, FAQs, testimonials, stats and footer", "Analytics: subscriptions, students per course, revenue and students by region"], "stack": ["Full-stack", "LMS", "Subscriptions", "Admin dashboard", "Analytics"], "outcome": "One platform for students to learn and for the team to run courses, subscriptions and the website.", "cats": ["Full-stack"], "imgs": ["boo-courses.jpg", "boo-stats.jpg", "boo-students.jpg", "boo-login.jpg", "boo-showcase.jpg"]}, {"n": "S", "title": "Solstice Psychologues – Loneliness Questionnaire", "short": "A multilingual self-assessment web app for a psychology practice, based on the UCLA Loneliness Scale.", "summary": "A free online questionnaire for Solstice Psychologues (solsticepsy.fr) that helps people assess their feeling of loneliness and find ways to strengthen their social ties. It is based on the UCLA Loneliness Scale and gives an interpretation adapted to each person's answers.", "role": "Web developer: questionnaire app, scoring and multilingual UI", "did": ["20-question flow with a 4-point scale and Previous, Next and Skip", "Progress grid showing answered, skipped and current questions", "Results calculated in the browser, nothing sent to a server", "French, English, Portuguese and Spanish versions", "Optional email capture for resources, plus legal and GDPR pages"], "stack": ["Web app", "Multilingual", "Privacy-first", "Scoring logic"], "outcome": "Live at survey.solsticepsy.fr: a private, five-minute self-assessment that leads visitors to the practice.", "cats": ["Full-stack"], "imgs": ["solstice-home.jpg", "solstice-question.jpg"], "link": "https://solsticepsy.fr/solitude/"}, {"n": "07", "title": "AI Sales Calling App", "short": "AI sales voice agents on VAPI, with call scheduling, a knowledge base and WhatsApp follow-ups.", "summary": "A Django application for setting up, scheduling and supporting sales interview calls, with AI voice agents for client conversations.", "role": "AI App Developer: Python, AI development and API integration", "did": ["VAPI to create and manage calls and schedules", "Knowledge base for interviewers during calls", "ElevenLabs voice agents for client conversations", "Backend and scheduling logic in Python and Django"], "stack": ["Python", "Django", "VAPI", "ElevenLabs", "Scheduling"], "outcome": "Teams organise calls, use voice agents and manage the information around each conversation from one application.", "cats": ["Voice AI", "Full-stack"], "imgs": ["07-0.jpg", "07-1.jpg"]}, {"n": "08", "title": "AI Sales Dashboard", "short": "One dashboard to create campaigns and monitor every AI sales call and its outcome.", "summary": "Sales ImplementAI: one interface for teams running inbound and outbound call campaigns across organisations, built for high call volumes.", "role": "Web App Developer: Python, AI implementation and APIs", "did": ["Organisation and campaign setup", "Call monitoring and activity review", "Reporting dashboards", "Backend structured for large call volumes"], "stack": ["Python", "Django", "Dashboards", "Call management"], "outcome": "Call information is easy to see and manage instead of being spread across different tools.", "cats": ["Full-stack"], "imgs": ["08-0.jpg", "08-1.jpg"]}, {"n": "02", "title": "AI Content Automation", "short": "Airtable → OpenAI → video → YouTube. A manual content process, fully automated in Python.", "summary": "A Python pipeline that replaced a manual content process end to end: from source data to a finished video on YouTube, with no copy-and-paste between tools.", "role": "Python AI Developer: AI model integration and automation", "did": ["Pulled source records from Airtable and generated content with OpenAI", "Wrote the results back to Airtable as the single source of truth", "Fed the content into an automated video build", "Published the finished videos to YouTube"], "stack": ["Python", "OpenAI API", "Airtable API", "YouTube API", "Video processing"], "outcome": "Repeated copy-and-paste work between tools is gone: data moves from source to published video as one process.", "cats": ["Automation"], "imgs": ["02-0.jpg", "02-1.jpg"]}, {"n": "05", "title": "AI Document Platform", "short": "Content-X-Ray: analyses a website or document with OpenAI, maps its themes in InfraNodus and outputs a PDF report.", "summary": "Content-X-Ray: a Next.js app that analyses a website or uploaded document and turns the result into a structured PDF report.", "role": "AI Web Developer: React, JavaScript and AI model integration", "did": ["URL and file input with document processing", "OpenAI analysis of the content", "Theme and relationship graph with InfraNodus", "Finished PDF report generated with CraftMyPDF"], "stack": ["Next.js", "React", "OpenAI API", "InfraNodus", "CraftMyPDF"], "outcome": "Users go from input to analysis, visualisation and a finished report in one app instead of moving between tools.", "cats": ["Full-stack"], "imgs": ["05-0.jpg"]}, {"n": "09", "title": "Python Video Automation", "short": "Puts a user's face onto a moving cartoon character in every frame, with Python and OpenCV.", "summary": "InspirationAnimation: a tool that places a user's cartoon face onto a moving character in every frame of a video, work that would otherwise be done by hand.", "role": "Python Developer: automation, video processing and AI tools", "did": ["Detection of a green target area on the character's face", "Frame-by-frame tracking as the character moves", "Position matching so the new face stays aligned", "Fully automated output video"], "stack": ["Python", "OpenCV", "Video processing"], "outcome": "Editing that would otherwise be done frame by frame is handled entirely by code.", "cats": ["Automation"], "imgs": ["09-0.jpg", "09-1.jpg"]}], "quotes": [{"q": "Maryam is one of the most talented freelancers on this platform. She took initiative, asked questions and shattered EVERY expectation I had.", "job": "Improve Python (Pyside6) UI", "date": "Jun 2025"}, {"q": "I was very impressed with the quality, communication, and efficiency of Maryam and team's work. They understood the requirements well and actually provided suggestions on how to make the project better.", "job": "Full-Stack Developer for Interactive Web Calculator", "date": "Feb 2026"}, {"q": "Maryam did a great job on redesign our site, which was in bad shape after a previous developer. I highly recommend Maryam and her work.", "job": "Website Redesign and Scalable Survey Platform PoC", "date": "Feb 2025"}, {"q": "Absolutely fantastic. Talented developer. Kind, understanding and just a pleasure to work with. Would recommend.", "job": "Pyside6 UI/UX Dashboard Page rework", "date": "Jul 2025"}]};
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const cats = ['All','AI agents','Prediction markets','Voice AI','Full-stack','Automation'];
-const grid = document.getElementById('grid'), filters = document.getElementById('filters');
-function render(cat){
-  grid.innerHTML = DATA.projects.filter(p => cat==='All' || p.cats.includes(cat)).map(p => `
-    <button class="card" data-n="${p.n}">
-      <div class="thumb"><img src="/${p.imgs[0]}" alt="${esc(p.title)}"></div>
-      <div class="body"><div class="cat">${p.cats.join(' · ')}</div><h3>${esc(p.title)}</h3><p>${esc(p.short)}</p>
-      <div class="tags">${p.stack.slice(0,4).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-      <div class="more">${p.imgs.length} screen${p.imgs.length>1?'s':''} · View project →</div></div>
-    </button>`).join('');
+const DATA = {"projects": [{"id": "risk", "feat": true, "title": "A Risk Manifesto", "kind": "AI agent platform for investment teams", "cats": ["AI agents", "Dashboards"], "short": "An AI Chief Risk Officer: ask about a portfolio and see structural risk, stress scenarios and hidden concentrations.", "summary": "A Risk Manifesto is an AI agent platform for CIOs, CROs and portfolio teams. A Chief Risk Officer agent answers plain-language questions about the loaded portfolio, while a live risk pane shows the base scenario, ten stress scenarios and twelve dependency themes behind each answer.", "did": ["Chief Risk Officer chat agent that answers about the loaded portfolio", "Risk pane with the CRO observation, standing concentrations and key metrics", "10 stress scenarios, e.g. Taiwan blockade, Hormuz supply, AI data-center buildout", "12 dependency themes, e.g. leading-edge foundry, grid equipment, cobalt", "Agent answers open the matching scenario or theme in the side pane", "Portfolio switching, compare view, downloads and scenario records"], "stack": ["Claude", "AI agents", "Risk engine", "Knowledge graph", "Full-stack"], "outcome": "Finance teams see where a portfolio is really concentrated and how a shock spreads through it, by asking an agent instead of reading reports.", "link": "https://ariskmanifesto.com/", "imgs": [{"src": "risk-0.jpg", "w": 1568, "h": 690}, {"src": "risk-1.jpg", "w": 1568, "h": 690}, {"src": "risk-2.jpg", "w": 1568, "h": 690}, {"src": "risk-3.jpg", "w": 1568, "h": 690}]}, {"id": "trade", "feat": true, "title": "Luxcrypta", "kind": "Predictive AI trading platform", "cats": ["AI agents", "Web apps"], "short": "Chat with a trained LLM that pulls live market data and returns predictions and trading decisions with its reasoning.", "summary": "Luxcrypta is a predictive AI trading platform. Users chat with a trained LLM that pulls live data from prediction markets, crypto, Forex and other modules, and returns a prediction or trading decision with the reasoning behind it.", "did": ["Polymarket events in list and grid views, with Predict and Place Bet", "Crypto prices and the Fear & Greed index, with Analyze and Predict per coin", "Forex live and historical rates, lottery results, sentiment and forecast modules", "Trained LLM returns a decision (e.g. STRONG BUY) with change, volume and sentiment reasoning", "Chat with saved threads, search, starred chats, web search, files and voice input"], "stack": ["LLM", "Django REST", "React", "PostgreSQL", "OpenAI", "Deepgram"], "outcome": "Complex market data turned into one conversation: ask about any market and get a prediction with the reasoning behind it.", "imgs": [{"src": "trade-0.jpg", "w": 1600, "h": 877}, {"src": "trade-1.jpg", "w": 1278, "h": 906}, {"src": "trade-2.jpg", "w": 1231, "h": 903}, {"src": "trade-3.jpg", "w": 1600, "h": 877}, {"src": "trade-4.jpg", "w": 1600, "h": 877}, {"src": "trade-5.jpg", "w": 1600, "h": 765}]}, {"id": "autism", "feat": true, "title": "Autism Scout", "kind": "AI support app for parents", "cats": ["AI agents", "Web apps"], "short": "Parents ask questions in their own words and get structured, sourced answers from a curated expert knowledge base.", "summary": "Autism Scout gives parents and carers of autistic children quick, reliable guidance. The AI chat answers from a curated expert knowledge base (RAG), turns answers into plans such as a 7-day practice plan, and sits inside a full product with accounts, Free and Pro plans and a resources directory.", "did": ["Retrieval-augmented chat: a Flask RAG service over a FAISS index of expert content", "Structured answers with summaries, suggestions and follow-up plans", "Editable action plans and saved conversations", "ABA provider checklist and vetting workbook", "Free and Pro plans with Stripe, email with Resend", "Resources directory and marketing landing page"], "stack": ["Next.js", "PostgreSQL", "Flask", "FAISS", "OpenAI", "Stripe"], "outcome": "A live product: families get practical, sourced next steps at any hour instead of searching forums.", "link": "https://autismscout.com/", "imgs": [{"src": "autism-0.jpg", "w": 1600, "h": 877}, {"src": "autism-1.jpg", "w": 1600, "h": 877}, {"src": "autism-2.jpg", "w": 1600, "h": 877}, {"src": "autism-3.jpg", "w": 1555, "h": 690}, {"src": "autism-4.jpg", "w": 1600, "h": 1756}, {"src": "autism-5.jpg", "w": 1600, "h": 2560}]}, {"id": "axora", "feat": true, "title": "Axora", "kind": "Trading journal and analytics SaaS", "cats": ["Web apps", "Dashboards"], "short": "Traders import broker trades, journal automatically and track P&L, profit factor and win rate, with an AI coach.", "summary": "Axora is a trading journal and analytics platform. Traders connect accounts or import broker exports, trades are journaled automatically, and they track net cumulative P&L, profit factor, win rate and average win/loss, with an AI trading coach on top.", "did": ["Broker trade import (IBKR) and manual trade entry", "Trades table with net cumulative P&L, profit factor and win %", "Journal, weekly quiz, challenges and AI trading coach", "Pro and Basic plans with Stripe checkout", "Admin dashboard: subscriptions, revenue and users", "Italian marketing landing page"], "stack": ["React", "Express", "PostgreSQL", "OpenAI", "Stripe"], "outcome": "All of a trader's accounts, trades and stats in one place, with AI feedback on how to improve.", "imgs": [{"src": "axora-0.jpg", "w": 1600, "h": 877}, {"src": "axora-1.jpg", "w": 404, "h": 646}, {"src": "axora-2.jpg", "w": 410, "h": 656}, {"src": "axora-3.jpg", "w": 390, "h": 410}, {"src": "axora-4.jpg", "w": 484, "h": 226}]}, {"id": "survey", "feat": true, "title": "Solstice Psychologues", "kind": "Psychology survey platform", "cats": ["Web apps", "Dashboards"], "short": "Private self-assessment questionnaires for a psychology practice, plus an admin dashboard for the research team.", "summary": "A survey platform for Solstice Psychologues (France). Visitors take the attachment and loneliness questionnaires (based on the UCLA Loneliness Scale) and get a personal result profile; the team uses an admin dashboard to follow respondents, compare results and track each survey.", "did": ["Question flow with an answer scale, progress grid, Previous, Next and Skip", "Personal result profiles, scored in the browser", "French, English, Portuguese and Spanish versions, GDPR pages", "Admin dashboard: 12,829 respondents, demographics and distributions", "Attachment and loneliness results tables and comparison charts"], "stack": ["Next.js", "NextUI", "Tailwind", "Charts", "Admin dashboard"], "outcome": "A five-minute private self-assessment that brings visitors to the practice, with clear data for the team.", "link": "https://solsticepsy.fr/solitude/", "imgs": [{"src": "survey-0.jpg", "w": 1568, "h": 690}, {"src": "survey-1.jpg", "w": 1568, "h": 690}, {"src": "survey-2.jpg", "w": 1536, "h": 864}, {"src": "survey-3.jpg", "w": 1536, "h": 1661}, {"src": "survey-4.jpg", "w": 1600, "h": 900}, {"src": "survey-5.jpg", "w": 1536, "h": 1377}]}, {"id": "pm", "title": "Portfolio Performance Dashboard", "kind": "Project portfolio analytics", "cats": ["Dashboards"], "short": "KPIs, cash flow, performance matrices and budget-versus-time analysis across a whole portfolio of projects.", "summary": "An analytics dashboard for a portfolio of projects: KPI cards, financial performance, project health, budget tiers, cash flow and matrices that show which projects are on time and on budget.", "did": ["Portfolio dashboard with KPI cards and project health", "Cash flow chart: plan, forecast and actual", "Performance matrix and budget-time matrix", "Time versus budget performance curves"], "stack": ["React", "Vite", "Python", "PostgreSQL"], "outcome": "Managers see which projects need attention at a glance instead of in spreadsheets.", "imgs": [{"src": "pm-0.jpg", "w": 1600, "h": 1258}, {"src": "pm-1.jpg", "w": 1600, "h": 900}, {"src": "pm-2.jpg", "w": 1600, "h": 900}, {"src": "pm-3.jpg", "w": 1600, "h": 900}, {"src": "pm-4.jpg", "w": 1600, "h": 900}]}, {"id": "boo", "title": "BooLearning", "kind": "Language-learning platform", "cats": ["Web apps", "Dashboards"], "short": "A platform for learning French, English and Spanish: marketing site, student LMS and a full admin panel.", "summary": "BooLearning is an education platform for French, English and Spanish. Students follow courses, learning plans and interactive exercises; admins manage teachers, students, courses, subscriptions and the website content from one dashboard.", "did": ["Marketing site with demo exercise, FAQs and booking", "Student LMS: course progress, learning plans and modules", "Instructor-led packages with discounted pricing", "Admin: teachers, students, courses, subscriptions and promo codes", "Analytics: subscriptions, students per course and revenue"], "stack": ["React", "Node.js", "PostgreSQL", "Subscriptions"], "outcome": "One platform for students to learn and for the team to run courses, subscriptions and the website.", "imgs": [{"src": "boo-0.jpg", "w": 1536, "h": 2457}, {"src": "boo-1.jpg", "w": 1280, "h": 817}, {"src": "boo-2.jpg", "w": 580, "h": 600}, {"src": "boo-3.jpg", "w": 1280, "h": 614}, {"src": "boo-4.jpg", "w": 1536, "h": 969}]}, {"id": "social", "title": "Eidara Content Automation", "kind": "Social media and YouTube autopilot", "cats": ["Automation", "AI agents"], "short": "n8n workflows and CrewAI agents that plan, post and reply on X and YouTube, using past performance.", "summary": "Automated publishing and reply handling for X (Twitter) and YouTube. n8n orchestrates triggers, content generation, approval and publishing, while CrewAI agents analyse past performance and suggest the next topics.", "did": ["X posting workflow with brand lore and safety checks", "YouTube posting workflow", "Mentions reply workflows for X and YouTube", "CrewAI agents for analytics and content planning"], "stack": ["n8n", "CrewAI", "Python", "X API", "YouTube API"], "outcome": "Posting and replies run on schedule, with topics chosen from what performed before.", "imgs": [{"src": "social-0.jpg", "w": 1440, "h": 900}, {"src": "social-1.jpg", "w": 1440, "h": 900}, {"src": "social-2.jpg", "w": 1440, "h": 900}, {"src": "social-3.jpg", "w": 1440, "h": 900}]}, {"id": "rvb", "title": "Rent vs Buy Calculator", "kind": "Interactive financial calculator", "cats": ["Web apps"], "short": "Sliders for property, mortgage and costs; instant charts and tables showing whether renting or buying wins.", "summary": "An interactive calculator that helps people decide whether renting or buying is better over time. A client-side financial model recalculates yearly costs as the user moves the sliders.", "did": ["Property, mortgage and cost inputs with sliders", "Summary of rent cost, buy cost and savings", "Cumulative and annual cost charts", "Cost breakdown tables and a full analysis report"], "stack": ["React", "Vite", "Charts"], "outcome": "A clear answer with the numbers behind it, in seconds.", "imgs": [{"src": "rvb-0.jpg", "w": 1600, "h": 900}, {"src": "rvb-1.jpg", "w": 1600, "h": 900}, {"src": "rvb-2.jpg", "w": 1600, "h": 900}, {"src": "rvb-3.jpg", "w": 1600, "h": 900}]}, {"id": "liiv", "title": "LiivDocs", "kind": "Legal case and document review", "cats": ["Web apps", "Dashboards"], "short": "Case dashboard, document review with approvals and a step-by-step case workflow for legal teams.", "summary": "A case and document review app for legal workflows: a dashboard of active cases and processing time, document review with approve and pending states, and a workflow view that tracks each case from documents sent to completion.", "did": ["Dashboard with active cases, recent activity and status breakdown", "Case document review with approvals", "Case workflow progress tracking"], "stack": ["Next.js", "PostgreSQL"], "outcome": "Every case's documents and progress in one place.", "imgs": [{"src": "liiv-0.jpg", "w": 1536, "h": 864}, {"src": "liiv-1.jpg", "w": 1536, "h": 1095}, {"src": "liiv-2.jpg", "w": 1536, "h": 1066}]}, {"id": "voice", "title": "AI Voice Agents", "kind": "Sales calls, booking and call transfer", "cats": ["Voice & chat", "AI agents"], "short": "VAPI voice agents that run sales calls, book Google Calendar appointments and transfer live calls.", "summary": "Voice agent work across several builds: a Django app that sets up and schedules AI sales calls on VAPI with ElevenLabs voices, a webhook backend that books Google Calendar slots and transfers live calls with Twilio, and a voice chatbot with Deepgram speech-to-text.", "did": ["VAPI assistants for sales and interview calls, with a knowledge base", "Google Calendar booking and next-free-slot lookup", "Live call transfer to the right department with Twilio TwiML", "Speech-to-text with Deepgram, voices with ElevenLabs"], "stack": ["VAPI", "ElevenLabs", "Deepgram", "Twilio", "Django", "Node.js"], "outcome": "Calls answered, booked and routed without a person on the line.", "code": "// Vapi tool-call webhooks: book Google Calendar slots, transfer live calls\nconst validateSchedule = ajv.compile({\n  type: \"object\",\n  properties: {\n    email:    { type: \"string\", format: \"email\" },\n    location: { type: \"string\" },\n    start:    { type: \"string\", format: \"date-time\" },\n    timeZone: { type: \"string\" }\n  },\n  required: [\"email\", \"location\", \"start\", \"timeZone\"],\n  additionalProperties: false\n});\n// handlers: scheduleAppointment(), findNextAvailableSlot(), getTransferTwiML()", "lang": "TypeScript", "imgs": [{"src": "voice-0.jpg", "w": 1500, "h": 721}, {"src": "voice-1.jpg", "w": 1456, "h": 736}, {"src": "voice-2.jpg", "w": 1458, "h": 736}]}, {"id": "iffa", "title": "Iffa Art Auctions", "kind": "Art bidding marketplace", "cats": ["Web apps"], "short": "Sellers list art pieces and run timed auctions with live countdowns.", "summary": "A marketplace where sellers list art and collectibles by category and run timed auctions, with live countdowns and bidding status on every piece.", "did": ["Seller product management by category", "Auctions list with status and live countdowns", "Product detail with dimensions and bidding status"], "stack": ["Next.js", "Django REST"], "outcome": "Sellers run their own auctions end to end.", "imgs": [{"src": "iffa-0.jpg", "w": 1536, "h": 926}, {"src": "iffa-1.jpg", "w": 1536, "h": 864}, {"src": "iffa-2.jpg", "w": 1536, "h": 1379}]}, {"id": "evadus", "title": "Evadus Desktop Assistant", "kind": "Windows AI assistant (PySide6)", "cats": ["AI agents"], "short": "Global hotkeys capture the screen and audio; answers stream into an overlay with follow-ups.", "summary": "A Windows desktop assistant built in Python and PySide6. Users capture screenshots and short audio clips with global hotkeys; the bundle goes to a vision model with Whisper transcripts, and the answer streams into an overlay window with follow-up questions. Accounts and credits run on Firebase.", "did": ["Screen snipping bundles with audio clips", "Streaming answers and rapid-fire summaries", "Follow-up question chain", "Accounts, credits and hotkeys with Firebase", "UI and dashboard rework in PySide6"], "stack": ["Python", "PySide6", "OpenAI vision", "Whisper", "Firebase"], "outcome": "Answers about anything on screen, one hotkey away.", "code": "def _build_messages(bundle_items, should_paraphrase,\n                    additional_context, client):\n    \"\"\"bundle_items: screenshots and audio clips.\"\"\"\n    audio_texts, image_b64_parts = [], []\n    for item in bundle_items:\n        if item.type == \"audio\":\n            t = _transcribe_audio(client, item.data, len(audio_texts))\n            if t:\n                audio_texts.append(t)          # Whisper transcript\n        elif item.type == \"screenshot\":\n            b64 = base64.standard_b64encode(item.data).decode(\"ascii\")\n            image_b64_parts.append(b64)        # sent to the vision model\n    ...", "lang": "Python", "imgs": []}, {"id": "roo", "title": "RootedCare+ Roo", "kind": "AI SMS assistant for caregivers", "cats": ["Voice & chat", "AI agents"], "short": "Caregivers text a number and get guided support, reminders, local resources and microgrant help.", "summary": "An SMS assistant that supports caregivers by text: guided conversations with a consistent voice, onboarding and follow-ups, reminders, a local resource directory and microgrant flows. Twilio posts each message to the service, which builds the context and replies.", "did": ["Twilio SMS webhook with blocklist and closure detection", "Prompt builder with conversation context and tone guide", "Onboarding, follow-up and reminder flows", "Local resource lookups and microgrant intents"], "stack": ["Python", "Flask", "Twilio", "OpenAI", "Stripe"], "outcome": "Support that works on any phone, no app to install.", "code": "def build_system_prompt(*, conversation_context=None, tone_guide=None,\n                        include_resource_concierge=False,\n                        include_crisis=False, include_repetition_guard=False):\n    \"\"\"Assemble a lightweight system prompt that keeps Roo's voice consistent.\"\"\"\n    context_text = format_context_for_prompt(conversation_context)\n    sections = [UNIFIED_ROO_PERSONALITY.format(context=context_text),\n                TEXT_ONLY_REMINDER]\n    if tone_guide:\n        sections.append(f\"Tone guide: {tone_guide}\")\n    if include_resource_concierge:\n        sections.append(RESOURCE_CONCIERGE_NOTE)\n    if include_crisis:\n        sections.append(CRISIS_SUPPORT_NOTE)\n    return \"\\n\\n\".join(s for s in sections if s)\n\n@app.route('/webhook', methods=['POST'])      # Twilio SMS in\ndef handle_sms(): ...", "lang": "Python", "imgs": []}, {"id": "xray", "title": "Content-X-Ray", "kind": "AI document analysis", "cats": ["AI agents", "Web apps"], "short": "Analyses a website or document with OpenAI, maps its themes in InfraNodus and outputs a PDF report.", "summary": "A Next.js app that analyses a website or uploaded document, maps its themes and relationships as a network graph, and turns the result into a structured PDF report.", "did": ["URL and file input with document processing", "OpenAI analysis of the content", "Theme and relationship graph with InfraNodus", "PDF report generated with CraftMyPDF"], "stack": ["Next.js", "OpenAI", "InfraNodus", "CraftMyPDF"], "outcome": "From input to analysis and a finished report in one app.", "imgs": [{"src": "xray-0.jpg", "w": 1500, "h": 697}]}, {"id": "pnd", "title": "Development Proforma Portal", "kind": "Government planning portal", "cats": ["Web apps"], "short": "Planning officers prepare and track PC-I to PC-V proformas for development schemes.", "summary": "A portal prototype for the Planning & Development Board, Punjab: officers prepare and track project proformas (PC-I to PC-V) for development schemes, from concept to completion report.", "did": ["Dashboard of PC-I to PC-V proformas", "Multi-section PC-I project proposal form", "PC-III quarterly progress report"], "stack": ["React", "Vite"], "outcome": "Long paper proformas turned into guided online forms.", "imgs": [{"src": "pnd-0.jpg", "w": 1536, "h": 962}, {"src": "pnd-1.jpg", "w": 1536, "h": 2457}, {"src": "pnd-2.jpg", "w": 1536, "h": 1424}]}, {"id": "docauto", "title": "DocAutoPlatform", "kind": "Document automation", "cats": ["Automation", "Web apps"], "short": "Generates legal and business documents from 57 templates, policies and client data.", "summary": "A Django platform that generates legal and business documents from templates, policies and client data, with an admin for clients, templates, policies and notifications.", "did": ["Document template library (57 templates)", "Policies and policy categories", "Clients, documents and notifications admin"], "stack": ["Django", "PostgreSQL", "Redis"], "outcome": "Documents produced from data instead of being written by hand.", "imgs": [{"src": "docauto-0.jpg", "w": 1536, "h": 2457}, {"src": "docauto-1.jpg", "w": 1536, "h": 2266}]}, {"id": "video", "title": "InspirationAnimation", "kind": "Python video automation", "cats": ["Automation"], "short": "Puts a user's face onto a moving cartoon character in every frame, with Python and OpenCV.", "summary": "A tool that places a user's cartoon face onto a moving character in every frame of a video, work that would otherwise be done by hand.", "did": ["Detection of a green target area on the character", "Frame-by-frame tracking as the character moves", "Position matching so the face stays aligned", "Fully automated output video"], "stack": ["Python", "OpenCV"], "outcome": "Frame-by-frame editing handled entirely by code.", "imgs": [{"src": "video-0.jpg", "w": 1500, "h": 700}, {"src": "video-1.jpg", "w": 1500, "h": 723}]}], "quotes": [{"q": "Maryam is one of the most talented freelancers on this platform. She took initiative, asked questions and shattered EVERY expectation I had.", "job": "Improve Python (PySide6) UI", "date": "Jun 2025"}, {"q": "I was very impressed with the quality, communication, and efficiency of Maryam and team's work. They understood the requirements well and actually provided suggestions on how to make the project better.", "job": "Full-Stack Developer for Interactive Web Calculator", "date": "Feb 2026"}, {"q": "Maryam did a great job on redesign our site, which was in bad shape after a previous developer. I highly recommend Maryam and her work.", "job": "Website Redesign and Scalable Survey Platform PoC", "date": "Feb 2025"}, {"q": "Absolutely fantastic. Talented developer. Kind, understanding and just a pleasure to work with. Would recommend.", "job": "PySide6 UI/UX Dashboard Page rework", "date": "Jul 2025"}]};
+const P = DATA.projects, esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad = i => String(i+1).padStart(2,'0');
+const cover = p => p.imgs.length ? '/img/' + p.imgs[0].src : null;
+document.getElementById('count').textContent = P.length;
+
+// index + filters
+const CATS = ['All','AI agents','Voice & chat','Automation','Web apps','Dashboards'];
+const idx = document.getElementById('index'), fil = document.getElementById('filters'), peek = document.getElementById('peek'), peekImg = peek.querySelector('img');
+function renderIndex(cat){
+  idx.innerHTML = P.map((p,i)=>({p,i})).filter(o=>cat==='All'||o.p.cats.includes(cat)).map(({p,i})=>`
+  <button class="row" data-id="${p.id}"><span class="rn mono">${pad(i)}</span><span class="rt">${esc(p.title)}</span><span class="rk">${esc(p.kind)}</span><span class="rs mono">${p.stack.slice(0,3).map(esc).join(' · ')}</span><span class="ra">→</span></button>`).join('');
 }
-filters.innerHTML = cats.map((c,i)=>`<button class="${i?'':'on'}" data-c="${c}">${c}</button>`).join('');
-filters.addEventListener('click', e => { const b=e.target.closest('button'); if(!b) return; filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on', x===b)); render(b.dataset.c); });
-render('All');
-const modal = document.getElementById('modal');
-grid.addEventListener('click', e => {
-  const c = e.target.closest('.card'); if(!c) return;
-  const p = DATA.projects.find(x => x.n === c.dataset.n);
-  document.getElementById('m-cat').textContent = p.cats.join(' · ');
-  document.getElementById('m-title').textContent = p.title;
-  document.getElementById('m-role').textContent = p.role;
-  const mi=document.getElementById('m-imgs'); mi.classList.toggle('small', !!p.small); mi.innerHTML = p.imgs.map(i=>`<img src="/${i}" alt="${esc(p.title)} screen">`).join('');
-  document.getElementById('m-sum').textContent = p.summary;
-  document.getElementById('m-out').textContent = p.outcome; const vl=document.querySelector('.verify'); if(p.link){vl.href=p.link; vl.textContent='Visit the live site ↗';} else {vl.href='https://www.upwork.com/freelancers/~01e7e5111c42a93c25'; vl.textContent='Verify on my Upwork portfolio ↗';}
-  document.getElementById('m-did').innerHTML = p.did.map(d=>`<li>${esc(d)}</li>`).join('');
-  document.getElementById('m-stack').innerHTML = p.stack.map(t=>`<span>${esc(t)}</span>`).join('');
-  modal.classList.add('open'); modal.scrollTop = 0; document.body.style.overflow='hidden';
+fil.innerHTML = CATS.map((c,i)=>`<button class="${i?'':'on'}" data-c="${c}">${c}</button>`).join('');
+fil.onclick = e => { const b = e.target.closest('button'); if(!b) return; fil.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); renderIndex(b.dataset.c); };
+renderIndex('All');
+idx.addEventListener('mousemove', e => {
+  const r = e.target.closest('.row'); if(!r){peek.classList.remove('on');return}
+  const p = P.find(x=>x.id===r.dataset.id), c = cover(p);
+  if(!c){peek.classList.remove('on');return}
+  if(peekImg.getAttribute('src')!==c) peekImg.src = c;
+  peek.style.left = Math.min(e.clientX+28, innerWidth-380)+'px'; peek.style.top = Math.min(e.clientY-120, innerHeight-260)+'px'; peek.classList.add('on');
+});
+idx.addEventListener('mouseleave', ()=>peek.classList.remove('on'));
+idx.addEventListener('click', e => { const r = e.target.closest('.row'); if(r) openP(r.dataset.id); });
+
+// case studies
+document.getElementById('caselist').innerHTML = P.filter(p=>p.feat).map(p=>`
+<article class="case reveal" data-id="${p.id}">
+  <div class="shot"><div class="frame" data-open="${p.id}"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="/img/${p.imgs[0].src}" alt="${esc(p.title)}"></div></div>
+  <div class="thumbs">${p.imgs.slice(0,5).map((im,j)=>`<button class="${j?'':'on'}" data-src="/img/${im.src}" aria-label="Screen ${j+1}"><img src="/img/${im.src}" alt=""></button>`).join('')}</div></div>
+  <div><span class="k mono">${esc(p.kind)}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>
+  <ul>${p.did.slice(0,4).map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
+  <div class="chips">${p.stack.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
+  <div class="acts"><button data-open="${p.id}">All ${p.imgs.length} screens &amp; details</button>${p.link?`<a href="${p.link}" target="_blank" rel="noopener">Live site ↗</a>`:''}</div></div>
+</article>`).join('');
+document.getElementById('caselist').addEventListener('click', e => {
+  const t = e.target.closest('.thumbs button');
+  if(t){ t.closest('.case').querySelector('.view img').src = t.dataset.src; t.parentNode.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===t)); return; }
+  const o = e.target.closest('[data-open]'); if(o) openP(o.dataset.open);
+});
+
+// grid
+document.getElementById('grid').innerHTML = P.filter(p=>!p.feat).map(p=>`
+<button class="card reveal" data-id="${p.id}">${p.imgs.length?`<div class="cv"><img src="/img/${p.imgs[0].src}" alt="${esc(p.title)}"></div>`:`<div class="cv code">${esc(p.code)}</div>`}
+<div class="cb"><span class="ck mono">${esc(p.kind)}</span><h4>${esc(p.title)}</h4><p>${esc(p.short)}</p><div class="chips">${p.stack.slice(0,4).map(s=>`<span>${esc(s)}</span>`).join('')}</div></div></button>`).join('');
+document.getElementById('grid').addEventListener('click', e => { const c = e.target.closest('.card'); if(c) openP(c.dataset.id); });
+
+// reviews
+document.getElementById('revs').innerHTML = DATA.quotes.map(q=>`<div class="rev reveal"><q>${esc(q.q)}</q><div class="by"><span>${esc(q.job)} · ${esc(q.date)}</span><span class="stars">★★★★★</span></div></div>`).join('');
+
+// modal
+const modal = document.getElementById('modal'); let cur = null, ci = 0;
+function showImg(){ const st = modal.querySelector('.stage img'); if(!st) return; st.src = '/img/'+cur.imgs[ci].src; modal.querySelectorAll('.mthumbs button').forEach((b,j)=>b.classList.toggle('on',j===ci)); }
+function openP(id){
+  cur = P.find(p=>p.id===id); ci = 0;
+  document.getElementById('m-kind').textContent = cur.kind;
+  document.getElementById('m-title').textContent = cur.title;
+  let media = '';
+  if(cur.imgs.length){
+    media += `<div class="stage"><img alt="${esc(cur.title)} screen">${cur.imgs.length>1?'<button class="nv prev" aria-label="Previous">←</button><button class="nv next" aria-label="Next">→</button>':''}</div>`;
+    if(cur.imgs.length>1) media += `<div class="mthumbs">${cur.imgs.map((im,j)=>`<button data-i="${j}" aria-label="Screen ${j+1}"><img src="/img/${im.src}" alt=""></button>`).join('')}</div>`;
+  }
+  if(cur.code) media += `<div class="codebox" style="${cur.imgs.length?'margin-top:16px':''}"><span class="lbl">Code excerpt · ${esc(cur.lang)}</span>${esc(cur.code)}</div>`;
+  document.getElementById('m-media').innerHTML = media;
+  document.getElementById('m-sum').textContent = cur.summary;
+  document.getElementById('m-out').textContent = cur.outcome;
+  document.getElementById('m-link').innerHTML = cur.link ? `<a class="live" href="${cur.link}" target="_blank" rel="noopener">Visit the live site ↗</a>` : '';
+  document.getElementById('m-did').innerHTML = cur.did.map(d=>`<li>${esc(d)}</li>`).join('');
+  document.getElementById('m-stack').innerHTML = cur.stack.map(s=>`<span>${esc(s)}</span>`).join('');
+  showImg(); modal.classList.add('open'); modal.scrollTop = 0; document.body.style.overflow = 'hidden'; peek.classList.remove('on');
+}
+modal.addEventListener('click', e => {
+  if(e.target===modal) return closeM();
+  if(e.target.closest('.prev')){ ci = (ci-1+cur.imgs.length)%cur.imgs.length; showImg(); }
+  if(e.target.closest('.next')){ ci = (ci+1)%cur.imgs.length; showImg(); }
+  const t = e.target.closest('.mthumbs button'); if(t){ ci = +t.dataset.i; showImg(); }
 });
 function closeM(){ modal.classList.remove('open'); document.body.style.overflow=''; }
 document.getElementById('m-close').onclick = closeM;
-modal.addEventListener('click', e => { if(e.target === modal) closeM(); });
-document.addEventListener('keydown', e => { if(e.key==='Escape') closeM(); });
-document.getElementById('reviews-list').innerHTML = DATA.quotes.map(q=>`<div class="review"><div class="stars">★★★★★</div><q>${esc(q.q)}</q><small>${esc(q.job)} · ${esc(q.date)}</small></div>`).join('');
+document.addEventListener('keydown', e => { if(!modal.classList.contains('open')) return; if(e.key==='Escape') closeM(); if(cur&&cur.imgs.length>1&&e.key==='ArrowRight'){ci=(ci+1)%cur.imgs.length;showImg()} if(cur&&cur.imgs.length>1&&e.key==='ArrowLeft'){ci=(ci-1+cur.imgs.length)%cur.imgs.length;showImg()} });
+
+// nav + reveal
+const nav = document.getElementById('nav'); addEventListener('scroll', ()=>nav.classList.toggle('scrolled', scrollY>10), {passive:true});
+const io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
