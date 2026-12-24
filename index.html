@@ -197,6 +197,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mbody li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:10px}
 .mbody li::before{content:"→";color:var(--acc)}
 .mbody .live{display:inline-block;margin-top:18px;font-weight:600;border-bottom:1px solid var(--ink)}
+.mbody .demo{margin-top:18px;padding:14px 16px;background:var(--paper2);border-radius:10px;font-size:15px;color:var(--ink2)}.mbody .demo a{font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink)}
 .mbody .live:hover{color:var(--acc);border-color:var(--acc)}
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
@@ -238,7 +239,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div></header>
 
 <section id="work" style="padding-top:56px"><div class="wrap">
-  <div class="shead reveal"><div><span class="num mono">01 · Index</span><h2>Selected work</h2></div><p>Every project below is real client work. Hover a row to preview it, click to open the screens and details.</p></div>
+  <div class="shead reveal"><div><span class="num mono">01 · Index</span><h2>Selected work</h2></div><p>Every project below is real client work. Hover a row to preview it, click to open the screens and details. <b style="color:var(--ink);font-weight:500">Want a live demo of any project? <a href="mailto:maryem.mohiyuddin@gmail.com?subject=Demo%20request" style="border-bottom:1px solid var(--ink)">Message me</a> and I'll walk you through it.</b></p></div>
   <div class="filters" id="filters"></div>
   <div class="index" id="index"></div>
 </div></section>
@@ -350,7 +351,7 @@ document.getElementById('caselist').innerHTML = P.filter(p=>p.feat).map(p=>`
   <div><h3>${esc(p.title)}</h3><p class="sub">${esc(p.kind)}</p><p>${esc(p.summary)}</p>
   <ul>${p.did.slice(0,4).map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
   <div class="chips">${p.stack.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
-  <div class="acts"><button data-open="${p.id}">All ${p.imgs.length} screens &amp; details</button>${p.link?`<a href="${p.link}" target="_blank" rel="noopener">Live site ↗</a>`:''}</div></div>
+  <div class="acts"><button data-open="${p.id}">${p.imgs.length>1?`All ${p.imgs.length} screens &amp; details`:`Screen &amp; details`}</button>${p.link?`<a href="${p.link}" target="_blank" rel="noopener">Live site ↗</a>`:''}<a href="mailto:maryem.mohiyuddin@gmail.com?subject=${encodeURIComponent('Demo request: '+p.title)}">Ask for a demo</a></div></div>
 </article>`).join('');
 document.getElementById('caselist').addEventListener('click', e => {
   const t = e.target.closest('.thumbs button');
@@ -383,7 +384,7 @@ function openP(id){
   document.getElementById('m-media').innerHTML = media;
   document.getElementById('m-sum').textContent = cur.summary;
   document.getElementById('m-out').textContent = cur.outcome;
-  document.getElementById('m-link').innerHTML = cur.link ? `<a class="live" href="${cur.link}" target="_blank" rel="noopener">Visit the live site ↗</a>` : '';
+  document.getElementById('m-link').innerHTML = (cur.link ? `<a class="live" href="${cur.link}" target="_blank" rel="noopener">Visit the live site ↗</a><br>` : '') + `<p class="demo">Want to see a demo of ${esc(cur.title)}? <a href="mailto:maryem.mohiyuddin@gmail.com?subject=${encodeURIComponent('Demo request: '+cur.title)}">Message me</a> and I'll walk you through it.</p>`;
   document.getElementById('m-did').innerHTML = cur.did.map(d=>`<li>${esc(d)}</li>`).join('');
   document.getElementById('m-stack').innerHTML = cur.stack.map(s=>`<span>${esc(s)}</span>`).join('');
   showImg(); modal.classList.add('open'); modal.scrollTop = 0; document.body.style.overflow = 'hidden'; peek.classList.remove('on');
